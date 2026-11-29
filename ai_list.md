@@ -228,3 +228,6 @@
 | Migrating our Messages API to Rust | https://www.anthropic.com/research/migrating-api-to-rust | ml/2026-11-28-ai.md | X | X |
 | The enterprise guide to securing coding agents | https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents | ml/2026-11-28-ai.md | X | X |
 | Investing in Linq | https://a16z.com/announcement/investing-in-linq/ | ml/2026-11-28-ai.md | X | X |
+| Switzerland reports first AI-enabled cyberattacks on critical infrastructure | https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400 | ml/2026-11-29-ai.md | X | X |
+| Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills | https://arxiv.org/abs/2611.30932 | ml/2026-11-29-ai.md | X | X |
+| Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents | https://arxiv.org/abs/2611.33676 | ml/2026-11-29-ai.md | X | X |
