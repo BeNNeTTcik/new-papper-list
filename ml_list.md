@@ -262,3 +262,8 @@
 | Latent Class Mixed Model Variational Autoencoders for Scalable Phenotyping of Health Trajectories | https://arxiv.org/abs/2611.32391 | ml/2026-11-26.md |
 | Toward Interpretable Clustering for Distinguishing Traveler Profiles | https://doi.org/10.1007/s42421-026-00187-z | ml/2026-11-26.md |
 | SurgGenesis: A Generative Surgical World Model for Future-Aware Surgical Understanding | https://arxiv.org/abs/2611.32054 | ml/2026-11-26.md |
+| SkinLesionNet++: a U-Net++ segmentation-aware hybrid CNN–vision transformer framework with CycleGAN augmentation for improved skin cancer classification | https://doi.org/10.1007/s44163-026-02378-7 | ml/2026-11-29.md |
+| Classification of Educational Vulnerability Status Using Boosting Methods on Imbalanced Socioeconomic Data | https://doi.org/10.18860/cauchy.v11i2.39670 | ml/2026-11-29.md |
+| Center Contrastive Long-Tailed Hashing for Unsupervised Remote Sensing Image Retrieval | https://doi.org/10.1109/TBDATA.2026.3718726 | ml/2026-11-29.md |
+| Dual-stage autoencoder and density clustering for unsupervised cloud intrusion detection | https://doi.org/10.11591/eei.v15i6.14121 | ml/2026-11-29.md |
+| Balanced Multi-View Feature Selection via Differential Information Loss and ℓ²_{ln,2}-norm | https://doi.org/10.1109/TKDE.2026.3735205 | ml/2026-11-29.md |
