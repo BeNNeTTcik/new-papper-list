@@ -231,3 +231,6 @@
 | Switzerland reports first AI-enabled cyberattacks on critical infrastructure | https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400 | ml/2026-11-29-ai.md | X | X |
 | Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills | https://arxiv.org/abs/2611.30932 | ml/2026-11-29-ai.md | X | X |
 | Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents | https://arxiv.org/abs/2611.33676 | ml/2026-11-29-ai.md | X | X |
+| New study casts doubt on how AI companies test the safety systems meant to keep their agents in check | https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/ | ml/2026-11-30-ai.md | X | X |
+| AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth | https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html | ml/2026-11-30-ai.md | X | X |
+| Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents | https://arxiv.org/abs/2611.29467 | ml/2026-11-30-ai.md | X | X |
