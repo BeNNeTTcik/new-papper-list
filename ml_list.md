@@ -262,3 +262,8 @@
 | Latent Class Mixed Model Variational Autoencoders for Scalable Phenotyping of Health Trajectories | https://arxiv.org/abs/2611.32391 | ml/2026-11-26.md |
 | Toward Interpretable Clustering for Distinguishing Traveler Profiles | https://doi.org/10.1007/s42421-026-00187-z | ml/2026-11-26.md |
 | SurgGenesis: A Generative Surgical World Model for Future-Aware Surgical Understanding | https://arxiv.org/abs/2611.32054 | ml/2026-11-26.md |
+| QS-ENN: Dataset-dependent Quantum Resampling for Imbalanced Medical Data under Exact-statevector Simulation | https://doi.org/10.22266/ijies2026.1130.79 | ml/2026-11-30.md |
+| Hydroclimatic Regionalization in Indonesia: A Comparative Study of Fuzzy C-Means and Gaussian Mixture Models | https://doi.org/10.18860/cauchy.v11i2.45896 | ml/2026-11-30.md |
+| Missing data recovery in chronic disease analytics using IKPFCM: interval-based kernel possibilistic fuzzy clustering framework | https://doi.org/10.1007/s12530-026-09906-x | ml/2026-11-30.md |
+| Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carlo Denoising | https://doi.org/10.1145/3829340.3842233 | ml/2026-11-30.md |
+| A Thematic Mapping Approach to Stunting Segmentation in Indonesia by Province Using Finite Mixture Partial Least Squares Method | https://doi.org/10.18860/cauchy.v11i2.45527 | ml/2026-11-30.md |
