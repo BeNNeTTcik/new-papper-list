@@ -234,3 +234,6 @@
 | New study casts doubt on how AI companies test the safety systems meant to keep their agents in check | https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/ | ml/2026-11-30-ai.md | X | X |
 | AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth | https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html | ml/2026-11-30-ai.md | X | X |
 | Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents | https://arxiv.org/abs/2611.29467 | ml/2026-11-30-ai.md | X | X |
+| Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane | https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai | ml/2026-12-01-ai.md | X | X |
+| Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ | ml/2026-12-01-ai.md | X | X |
+| Apple strikes deals with news publishers to make Siri AI more useful | https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/ | ml/2026-12-01-ai.md | X | X |
