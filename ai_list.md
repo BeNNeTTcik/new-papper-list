@@ -237,3 +237,6 @@
 | Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane | https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai | ml/2026-12-01-ai.md | X | X |
 | Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ | ml/2026-12-01-ai.md | X | X |
 | Apple strikes deals with news publishers to make Siri AI more useful | https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/ | ml/2026-12-01-ai.md | X | X |
+| AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks | https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks | ml/2026-12-02-ai.md | X | X |
+| Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers | https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/ | ml/2026-12-02-ai.md | X | X |
+| Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey | https://arxiv.org/abs/2611.23260 | ml/2026-12-02-ai.md | X | X |
