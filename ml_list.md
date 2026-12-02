@@ -267,3 +267,8 @@
 | Missing data recovery in chronic disease analytics using IKPFCM: interval-based kernel possibilistic fuzzy clustering framework | https://doi.org/10.1007/s12530-026-09906-x | ml/2026-11-30.md |
 | Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carlo Denoising | https://doi.org/10.1145/3829340.3842233 | ml/2026-11-30.md |
 | A Thematic Mapping Approach to Stunting Segmentation in Indonesia by Province Using Finite Mixture Partial Least Squares Method | https://doi.org/10.18860/cauchy.v11i2.45527 | ml/2026-11-30.md |
+| Fast Bipartite Graph Clustering | https://doi.org/10.1109/TKDE.2026.3734593 | ml/2026-12-02.md |
+| Clean Graph Reconstruction on Grassmann Manifold for Multiview Clustering | https://doi.org/10.1109/JIOT.2026.3735369 | ml/2026-12-02.md |
+| Dynamic oversampling and generative techniques for enhanced credit card fraud detection | https://doi.org/10.11591/ijai.v15.i6.pp5925-5935 | ml/2026-12-02.md |
+| Feature selection and class balancing for breast cancer classification using ribonucleic acid sequencing data | https://doi.org/10.11591/ijai.v15.i6.pp5900-5911 | ml/2026-12-02.md |
+| Center Contrastive Long-Tailed Hashing for Unsupervised Remote Sensing Image Retrieval | https://doi.org/10.1109/TBDATA.2026.3718726 | ml/2026-12-02.md |
