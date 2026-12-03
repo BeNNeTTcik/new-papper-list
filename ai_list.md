@@ -237,3 +237,6 @@
 | Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane | https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai | ml/2026-12-01-ai.md | X | X |
 | Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ | ml/2026-12-01-ai.md | X | X |
 | Apple strikes deals with news publishers to make Siri AI more useful | https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/ | ml/2026-12-01-ai.md | X | X |
+| Introducing Amazon Ergo: A fast, cost-effective open-weights model | https://www.aboutamazon.com/amazon-ergo | ml/2026-12-03-ai.md | X | X |
+| Meet DR Tulu 2 — open 4B deep research agent (Ai2) | https://x.com/allen_ai/status/2127798089943556132 | ml/2026-12-03-ai.md | X | X |
+| Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do | https://blogs.cisco.com/ai/cisco-foundation-ai-sec-ace-measuring-cybersecurity-agents | ml/2026-12-03-ai.md | X | X |
