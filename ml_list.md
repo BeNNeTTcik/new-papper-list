@@ -272,3 +272,8 @@
 | Dynamic oversampling and generative techniques for enhanced credit card fraud detection | https://doi.org/10.11591/ijai.v15.i6.pp5925-5935 | ml/2026-12-02.md |
 | Feature selection and class balancing for breast cancer classification using ribonucleic acid sequencing data | https://doi.org/10.11591/ijai.v15.i6.pp5900-5911 | ml/2026-12-02.md |
 | Center Contrastive Long-Tailed Hashing for Unsupervised Remote Sensing Image Retrieval | https://doi.org/10.1109/TBDATA.2026.3718726 | ml/2026-12-02.md |
+| Prior Shift in Disguise: Rethinking the Evaluation of Data Augmentation for Rare-Attack Network Intrusion Detection | https://arxiv.org/abs/2612.00810 | ml/2026-12-03.md |
+| Addressing class imbalance in credit card fraud detection using Mahalanobis-based undersampling of extreme observations | https://doi.org/10.1016/j.heliyon.2026.e45763 | ml/2026-12-03.md |
+| Dual-stage autoencoder and density clustering for unsupervised cloud intrusion detection | https://doi.org/10.11591/eei.v15i6.14121 | ml/2026-12-03.md |
+| Internal and External Verification Assisted Deep Clustering Network for Unsupervised Multimodal Fake News Detection | https://doi.org/10.1109/TBDATA.2026.3725875 | ml/2026-12-03.md |
+| Decoupled Propagation–Sharpening Symmetric Nonnegative Matrix Factorization for Multiview Clustering | https://doi.org/10.1109/JIOT.2026.3738768 | ml/2026-12-03.md |
