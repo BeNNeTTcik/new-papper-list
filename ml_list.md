@@ -277,3 +277,8 @@
 | Dual-stage autoencoder and density clustering for unsupervised cloud intrusion detection | https://doi.org/10.11591/eei.v15i6.14121 | ml/2026-12-03.md |
 | Internal and External Verification Assisted Deep Clustering Network for Unsupervised Multimodal Fake News Detection | https://doi.org/10.1109/TBDATA.2026.3725875 | ml/2026-12-03.md |
 | Decoupled Propagation–Sharpening Symmetric Nonnegative Matrix Factorization for Multiview Clustering | https://doi.org/10.1109/JIOT.2026.3738768 | ml/2026-12-03.md |
+| Clustering Gaussian Mixtures With Missing Data: Computational and Statistical Thresholds | https://arxiv.org/abs/2612.03565 | ml/2026-12-04.md |
+| v-Means: A Visible and Explainable Clustering Algorithm | https://arxiv.org/abs/2612.02951 | ml/2026-12-04.md |
+| A Systematization of Synthetic Network Data Augmentation | https://arxiv.org/abs/2612.03911 | ml/2026-12-04.md |
+| Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | https://arxiv.org/abs/2612.03742 | ml/2026-12-04.md |
+| Blood-Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain | https://doi.org/10.1021/acs.jcim.6c01528 | ml/2026-12-04.md |
