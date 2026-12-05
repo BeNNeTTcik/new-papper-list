@@ -240,3 +240,7 @@
 | Introducing Amazon Ergo: A fast, cost-effective open-weights model | https://www.aboutamazon.com/amazon-ergo | ml/2026-12-03-ai.md | X | X |
 | Meet DR Tulu 2 — open 4B deep research agent (Ai2) | https://x.com/allen_ai/status/2127798089943556132 | ml/2026-12-03-ai.md | X | X |
 | Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do | https://blogs.cisco.com/ai/cisco-foundation-ai-sec-ace-measuring-cybersecurity-agents | ml/2026-12-03-ai.md | X | X |
+| AWS Greenlight lets organizations trust AI agents with their most complex work | https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents | ml/2026-12-05-ai.md | X | X |
+| Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business | https://www.salesforce.com/news/stories/agent-identity-business-context/ | ml/2026-12-05-ai.md | X | X |
+| Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds | https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/ | ml/2026-12-05-ai.md | X | X |
+| MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness | https://arxiv.org/abs/2612.05041 | ml/2026-12-05-ai.md | X | X |
