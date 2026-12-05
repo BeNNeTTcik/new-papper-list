@@ -282,3 +282,8 @@
 | A Systematization of Synthetic Network Data Augmentation | https://arxiv.org/abs/2612.03911 | ml/2026-12-04.md |
 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | https://arxiv.org/abs/2612.03742 | ml/2026-12-04.md |
 | Blood-Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain | https://doi.org/10.1021/acs.jcim.6c01528 | ml/2026-12-04.md |
+| Breaking the Feedback Loop: Counterfactual Dual Reallocation for Multimodal Imbalanced Learning | https://arxiv.org/abs/2612.05437 | ml/2026-12-05.md |
+| Evaluasi Dampak SMOTE dan Analisis Kebocoran Data pada Prediksi Cacat Perangkat Lunak Berbasis Extra Trees dan Random Forest (NASA KC1) | https://doi.org/10.58602/jaiti.v4i4.461 | ml/2026-12-05.md |
+| Prediksi Sifat Bug pada Dataset ASF JIRA Menggunakan Kerangka Kerja PSO–Ensemble dan SMOTE–Tomek | https://doi.org/10.63447/jimik.v8i1.2183 | ml/2026-12-05.md |
+| Deep Newton Unfolding Guided Low-Rank Representation for Subspace Clustering | https://arxiv.org/abs/2612.05296 | ml/2026-12-05.md |
+| Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility | https://arxiv.org/abs/2612.04857 | ml/2026-12-05.md |
