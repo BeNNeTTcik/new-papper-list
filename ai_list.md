@@ -244,3 +244,7 @@
 | Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business | https://www.salesforce.com/news/stories/agent-identity-business-context/ | ml/2026-12-05-ai.md | X | X |
 | Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds | https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/ | ml/2026-12-05-ai.md | X | X |
 | MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness | https://arxiv.org/abs/2612.05041 | ml/2026-12-05-ai.md | X | X |
+| Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents | https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/ | ml/2026-12-06-ai.md | X | X |
+| NVIDIA Open Models Advance Frontier for Enterprises and Industries (Nemotron 4) | https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries | ml/2026-12-06-ai.md | X | X |
+| GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules | https://thenewstack.io/agents-md-instruction-files/ | ml/2026-12-06-ai.md | X | X |
+| Akamai Helps Safeguard Enterprise AI Agents with New Agent Security Solution | https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution | ml/2026-12-06-ai.md | X | X |
