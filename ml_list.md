@@ -282,3 +282,6 @@
 | A Systematization of Synthetic Network Data Augmentation | https://arxiv.org/abs/2612.03911 | ml/2026-12-04.md |
 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | https://arxiv.org/abs/2612.03742 | ml/2026-12-04.md |
 | Blood-Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain | https://doi.org/10.1021/acs.jcim.6c01528 | ml/2026-12-04.md |
+| Taroc: Pinpointing Carpet-Bombing DDoS via Prefix-Hierarchy Aggregation | https://doi.org/10.1145/3843179.3858040 | ml/2026-12-06.md |
+| Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges | https://doi.org/10.54878/9bv6m266 | ml/2026-12-06.md |
+| IoT device behaviour profiling using ML-driven network traffic analysis | https://doi.org/10.1108/IJPCC-05-2026-0303 | ml/2026-12-06.md |
