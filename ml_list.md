@@ -285,3 +285,6 @@
 | Taroc: Pinpointing Carpet-Bombing DDoS via Prefix-Hierarchy Aggregation | https://doi.org/10.1145/3843179.3858040 | ml/2026-12-06.md |
 | Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges | https://doi.org/10.54878/9bv6m266 | ml/2026-12-06.md |
 | IoT device behaviour profiling using ML-driven network traffic analysis | https://doi.org/10.1108/IJPCC-05-2026-0303 | ml/2026-12-06.md |
+| Thalamic Volume and Alzheimer's Disease Classification in ADNI: A Hypothesis-Generating MRI-Genetics Analysis under Class-Imbalance Correction | https://doi.org/10.64898/2026.12.03.26369580 | ml/2026-12-07.md |
+| Mixed-methods clustering of multi-source data to identify population subgroups based on BMI-associated variables | https://doi.org/10.1007/s41060-026-01360-x | ml/2026-12-07.md |
+| Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus | https://doi.org/10.1016/j.jfma.2026.11.045 | ml/2026-12-07.md |
