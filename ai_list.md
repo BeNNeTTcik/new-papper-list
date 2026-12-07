@@ -248,3 +248,7 @@
 | NVIDIA Open Models Advance Frontier for Enterprises and Industries (Nemotron 4) | https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries | ml/2026-12-06-ai.md | X | X |
 | GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules | https://thenewstack.io/agents-md-instruction-files/ | ml/2026-12-06-ai.md | X | X |
 | Akamai Helps Safeguard Enterprise AI Agents with New Agent Security Solution | https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution | ml/2026-12-06-ai.md | X | X |
+| Claude Managed Agents for Amazon Bedrock is now available in public preview | https://claude.com/blog/claude-managed-agents-for-amazon-bedrock | ml/2026-12-07-ai.md | X | X |
+| OpenAI rolls out Dots agent to ChatGPT Plus | https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/ | ml/2026-12-07-ai.md | X | X |
+| F5 Bets $700 Million on AI Agent Security With Zenity Deal | https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal | ml/2026-12-07-ai.md | X | X |
+| Defending Against Malicious Use of Agentic Offensive Frameworks (CISA) | https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d | ml/2026-12-07-ai.md | X | X |
