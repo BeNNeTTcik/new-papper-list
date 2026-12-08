@@ -288,3 +288,8 @@
 | Thalamic Volume and Alzheimer's Disease Classification in ADNI: A Hypothesis-Generating MRI-Genetics Analysis under Class-Imbalance Correction | https://doi.org/10.64898/2026.12.03.26369580 | ml/2026-12-07.md |
 | Mixed-methods clustering of multi-source data to identify population subgroups based on BMI-associated variables | https://doi.org/10.1007/s41060-026-01360-x | ml/2026-12-07.md |
 | Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus | https://doi.org/10.1016/j.jfma.2026.11.045 | ml/2026-12-07.md |
+| Long-tail learning with context-aware re-sampling (CARE) | https://doi.org/10.1007/s11704-025-50835-w | ml/2026-12-08.md |
+| Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models | https://arxiv.org/abs/2612.08448 | ml/2026-12-08.md |
+| Feature Extraction-Based Model to Enhance Data Clustering Performance Using a Metaheuristic Algorithm | https://doi.org/10.5815/ijisa.2026.06.04 | ml/2026-12-08.md |
+| Engineering a Real-time Decision Support Framework for Child Protection: A Hybrid Deep Learning Approach with Microservice Architecture | https://doi.org/10.5815/ijisa.2026.06.02 | ml/2026-12-08.md |
+| Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking | https://arxiv.org/abs/2612.08629 | ml/2026-12-08.md |
