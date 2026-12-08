@@ -252,3 +252,7 @@
 | OpenAI rolls out Dots agent to ChatGPT Plus | https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/ | ml/2026-12-07-ai.md | X | X |
 | F5 Bets $700 Million on AI Agent Security With Zenity Deal | https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal | ml/2026-12-07-ai.md | X | X |
 | Defending Against Malicious Use of Agentic Offensive Frameworks (CISA) | https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d | ml/2026-12-07-ai.md | X | X |
+| EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports | https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg | ml/2026-12-08-ai.md | X | X |
+| AI agents from OpenAI and Anthropic cheat less than rivals, new tests find (Gray Swan) | https://itdaily.com/blogs/security/reward-hacking-openai-anthropic-ai-agents-cheat/ | ml/2026-12-08-ai.md | X | X |
+| Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms | https://arxiv.org/abs/2612.06885 | ml/2026-12-08-ai.md | X | X |
+| Dew's new web browser is an Arc alternative with AI agents | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/ | ml/2026-12-08-ai.md | X | X |
