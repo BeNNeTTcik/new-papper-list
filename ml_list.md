@@ -293,3 +293,8 @@
 | Feature Extraction-Based Model to Enhance Data Clustering Performance Using a Metaheuristic Algorithm | https://doi.org/10.5815/ijisa.2026.06.04 | ml/2026-12-08.md |
 | Engineering a Real-time Decision Support Framework for Child Protection: A Hybrid Deep Learning Approach with Microservice Architecture | https://doi.org/10.5815/ijisa.2026.06.02 | ml/2026-12-08.md |
 | Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking | https://arxiv.org/abs/2612.08629 | ml/2026-12-08.md |
+| DTA: Decoupled Two-Stage Vision-Language Alignment Method for Long-Tailed Dermoscopic Skin Lesion Classification | https://arxiv.org/abs/2612.10675 | ml/2026-12-09.md |
+| Consensus Clustering: Online and Fully Dynamic | https://arxiv.org/abs/2612.11343 | ml/2026-12-09.md |
+| LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets | https://arxiv.org/abs/2612.11072 | ml/2026-12-09.md |
+| Dynamic Consistent Proportionally Fair Clustering | https://arxiv.org/abs/2612.10239 | ml/2026-12-09.md |
+| A supervised learning filter for column selection in column generation-and-enumeration algorithm | https://arxiv.org/abs/2612.11297 | ml/2026-12-09.md |
