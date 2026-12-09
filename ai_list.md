@@ -256,3 +256,7 @@
 | AI agents from OpenAI and Anthropic cheat less than rivals, new tests find (Gray Swan) | https://itdaily.com/blogs/security/reward-hacking-openai-anthropic-ai-agents-cheat/ | ml/2026-12-08-ai.md | X | X |
 | Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms | https://arxiv.org/abs/2612.06885 | ml/2026-12-08-ai.md | X | X |
 | Dew's new web browser is an Arc alternative with AI agents | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/ | ml/2026-12-08-ai.md | X | X |
+| What to know about neuralese, the secret language only AI understands (Microsoft, Brad Smith) | https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft | ml/2026-12-09-ai.md | X | X |
+| Canva introduces Cora, its next-generation AI design agent | https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/ | ml/2026-12-09-ai.md | X | X |
+| Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents | https://arxiv.org/abs/2612.06991 | ml/2026-12-09-ai.md | X | X |
+| BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks | https://arxiv.org/abs/2612.10537 | ml/2026-12-09-ai.md | X | X |
