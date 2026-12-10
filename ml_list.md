@@ -315,3 +315,5 @@
 | Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation | https://doi.org/10.1007/s11042-026-21994-0 | ml/2026-11-28.md |
 | A comparative study of temporal modeling for large-scale Vietnamese isolated sign language recognition | https://doi.org/10.1007/s10791-026-10903-6 | ml/2026-11-28.md |
 | Statistical Perspectives on Mediterranean Precipitation: Power-Law Insights in Hydro-Climatology | https://doi.org/10.1007/s11269-026-04938-z | ml/2026-11-28.md |
+| SkinLesionNet++: a U-Net++ segmentation-aware hybrid CNN–vision transformer framework with CycleGAN augmentation for improved skin cancer classification | https://doi.org/10.1007/s44163-026-02378-7 | ml/2026-11-29.md |
+| Balanced Multi-View Feature Selection via Differential Information Loss and ℓ²_{ln,2}-norm | https://doi.org/10.1109/TKDE.2026.3735205 | ml/2026-11-29.md |
