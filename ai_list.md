@@ -260,3 +260,7 @@
 | Canva introduces Cora, its next-generation AI design agent | https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/ | ml/2026-12-09-ai.md | X | X |
 | Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents | https://arxiv.org/abs/2612.06991 | ml/2026-12-09-ai.md | X | X |
 | BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks | https://arxiv.org/abs/2612.10537 | ml/2026-12-09-ai.md | X | X |
+| Bringing the Gemini agent to businesses everywhere | https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ | ml/2026-12-10-ai.md | X | X |
+| EconSecBench: Benchmarking the Economic Security of LLM Agents | https://arxiv.org/abs/2612.12320 | ml/2026-12-10-ai.md | X | X |
+| Most risky AI agent behavior needs no attacker (Pluto Security report) | https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/ | ml/2026-12-10-ai.md | X | X |
+| New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise | https://itnerd.blog/2026/12/09/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise/ | ml/2026-12-10-ai.md | X | X |
