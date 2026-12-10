@@ -298,3 +298,7 @@
 | LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets | https://arxiv.org/abs/2612.11072 | ml/2026-12-09.md |
 | Dynamic Consistent Proportionally Fair Clustering | https://arxiv.org/abs/2612.10239 | ml/2026-12-09.md |
 | A supervised learning filter for column selection in column generation-and-enumeration algorithm | https://arxiv.org/abs/2612.11297 | ml/2026-12-09.md |
+| Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering | https://arxiv.org/abs/2612.13181 | ml/2026-12-10.md |
+| CoDyClust: Constrained Dynamic Clustering for Microblog Streams | https://arxiv.org/abs/2612.12291 | ml/2026-12-10.md |
+| Which ELBO Do We Actually Use? On Posterior Factorizations in Variational Autoencoders with Gaussian Mixture Priors | https://arxiv.org/abs/2612.12847 | ml/2026-12-10.md |
+| FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance | https://arxiv.org/abs/2612.12503 | ml/2026-12-10.md |
