@@ -266,3 +266,7 @@
 | AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks | https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks | ml/2026-12-02-ai.md | X | X |
 | Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers | https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/ | ml/2026-12-02-ai.md | X | X |
 | Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey | https://arxiv.org/abs/2611.23260 | ml/2026-12-02-ai.md | X | X |
+| A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial (RaDaR, Nature Medicine) | https://www.nature.com/articles/s41591-026-04765-0 | ai/2026-12-10.md | X | X |
+| A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half | https://thenewstack.io/bash-only-agent-harness/ | ai/2026-12-10.md | X | X |
+| Exclusive: Speakeasy introduces 'Okta for agents' to manage identities | https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/ | ai/2026-12-10.md | X | X |
+| AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months | https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/ | ai/2026-12-10.md | X | X |
