@@ -128,7 +128,6 @@
 | An adaptive statistical and clustering-based sensor sleep management framework for energy-efficient IoT networks           | https://doi.org/10.1007/s44163-026-02510-7                                  | ml/2026-10-19.md |
 | Improved approximation algorithm for min-max correlation clustering problem with penalties                                 | https://doi.org/10.1007/s10878-026-01496-3                                  | ml/2026-10-19.md |
 | Where Does Hardness Come From? An Instance Hardness Analysis of Substance-Use Prediction in Brazilian Adolescents           | https://doi.org/10.5753/kdmile.2026.31988                                   | ml/2026-10-20.md |
-| Predicting High-Risk Conflicts on Highways Using Hybrid Deep Learning Resampling and Explainable Artificial Intelligence    | https://doi.org/10.1061/jccee5.cpeng-7065                                   | ml/2026-10-20.md |
 | PLC-Embedded Virtual Pressure Sensor with Continual Learning for Mining Tailings Pumping                                    | https://doi.org/10.5753/kdmile.2026.32067                                   | ml/2026-10-20.md |
 | LLM-based Description Enrichment for Short Video Clustering                                                                 | https://doi.org/10.5753/kdmile.2026.32100                                   | ml/2026-10-20.md |
 | A Comparative Evaluation of Embedding Models for Retrieval and Clustering of Brazilian Legislative Amendments               | https://doi.org/10.5753/kdmile.2026.32143                                   | ml/2026-10-20.md |
@@ -202,7 +201,6 @@
 | ORCA: Orthogonal Residual Consensus Alignment for Multi-View Clustering | https://arxiv.org/abs/2611.16749 | ml/2026-11-14.md |
 | MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI | https://arxiv.org/abs/2611.17199 | ml/2026-11-14.md |
 | Comparative Evaluation of Machine Learning Models for Credit Card Approval Prediction Using Class Imbalance Handling Methods in the PyCaret AutoML Framework (SMOTE vs random undersampling) | https://doi.org/10.35870/jtik.v11i1.7884 | ml/2026-11-14.md |
-| Classification of Educational Vulnerability Status Using Boosting Methods on Imbalanced Socioeconomic Data (SMOTEBoost/RUSBoost/RBBoost) | https://doi.org/10.18860/cauchy.v11i2.39670 | ml/2026-11-14.md |
 | Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics | https://arxiv.org/abs/2611.16460 | ml/2026-11-14.md |
 | A Topology-Feature Disentangled Deep Clustering Method for scRNA-seq Based on Graph-to-MLP Distillation (scAdaG2M) | https://doi.org/10.1093/bioinformatics/btag827 | ml/2026-11-15.md |
 | scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering | https://doi.org/10.1093/bioadv/vbag338 | ml/2026-11-15.md |
@@ -307,3 +305,8 @@
 | What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition? | https://arxiv.org/abs/2612.15422 | ml/2026-12-10.md |
 | ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams | https://arxiv.org/abs/2612.13138 | ml/2026-12-10.md |
 | STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy | https://arxiv.org/abs/2612.14300 | ml/2026-12-10.md |
+| SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached | https://arxiv.org/abs/2611.34511 | ml/2026-11-27.md |
+| CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport | https://arxiv.org/abs/2611.34012 | ml/2026-11-27.md |
+| From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events | https://arxiv.org/abs/2611.34858 | ml/2026-11-27.md |
+| Using waveform types, discrete Sobolev distances, and trend compatibility to cluster short time series of clinical data | https://arxiv.org/abs/2611.33623 | ml/2026-11-27.md |
+| How resampling method can help us: Improving the Delta model | https://arxiv.org/abs/2611.34137 | ml/2026-11-27.md |
