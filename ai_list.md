@@ -136,14 +136,14 @@
 | Akamai Agent Sandbox | https://www.akamai.com/products/akamai-agent-sandbox | ai/2026-10-29.md | X | X |
 | Introducing GPT-6.1 Terra | https://openai.com/index/introducing-gpt-6-1-terra/ | ml/2026-10-30.md | X | X |
 | Google DeepMind debuts Genie 4 world model with native audio | https://aiweekly.co/alerts/google-deepmind-debuts-genie-4-world-model-with-native-audio | ml/2026-10-30.md | X | X |
-| Act on Your Behalf, Beyond Your Authorization: Benchmarking LLM Agent Authorization Alignment | https://arxiv.org/abs/2610.27548 | ml/2026-10-31-ai.md | X | X |
-| AutoVend: Benchmarking LLM Agents on Long-Horizon Autonomous Vending Operations | https://arxiv.org/abs/2610.36980 | ml/2026-10-31-ai.md | X | X |
-| EPSBench: Benchmarking LLM Agents for Earnings Forecasting | https://arxiv.org/abs/2610.38293 | ml/2026-10-31-ai.md | X | X |
+| Act on Your Behalf, Beyond Your Authorization: Benchmarking LLM Agent Authorization Alignment | https://arxiv.org/abs/2610.27548 | ai/2026-10-31.md | X | X |
+| AutoVend: Benchmarking LLM Agents on Long-Horizon Autonomous Vending Operations | https://arxiv.org/abs/2610.36980 | ai/2026-10-31.md | X | X |
+| EPSBench: Benchmarking LLM Agents for Earnings Forecasting | https://arxiv.org/abs/2610.38293 | ai/2026-10-31.md | X | X |
 | Early progress on accelerating drug development with Claude | https://www.anthropic.com/research/early-progress-drug-development | ml/2026-11-01.md | X | X |
 | Expanding our partnership with GSA to bring Claude to all levels of government | https://www.anthropic.com/news/expanding-partnership-gsa | ml/2026-11-01.md | X | X |
 | Strengthening our defenses against distillation attacks | https://www.anthropic.com/news/distillation-defenses | ml/2026-11-01.md | X | X |
-| DoorDash said it's only received 'several hundred' orders from AI agents | https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/ | ml/2026-11-02-ai.md | X | X |
-| Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round | https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/ | ml/2026-11-02-ai.md | X | X |
+| DoorDash said it's only received 'several hundred' orders from AI agents | https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/ | ai/2026-11-02.md | X | X |
+| Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round | https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/ | ai/2026-11-02.md | X | X |
 | DeepSeek open-sources Super-Agent, a coding agent that reads team chats | https://thenextweb.com/news/deepseek-super-agent-open-source-coding-agent | ml/2026-11-03.md | X | X |
 | Anthropic's message threads let Claude agents skip resending chats | https://thenextweb.com/news/anthropic-message-threads-beta-claude-api-agents | ml/2026-11-03.md | X | X |
 | Musk says Grok Bot costs were unsustainably high as users ran out early | https://thenextweb.com/news/grok-bot-costs-unsustainably-high-musk-usage-limits | ml/2026-11-03.md | X | X |
@@ -162,110 +162,110 @@
 | OpenAI: A thousand fewer paths to root (948 podatności Linuksa znalezionych przez agenta) | https://openai.com/index/a-thousand-fewer-paths-to-root/ | ml/2026-11-08.md | X | X |
 | WorkOS says attacker used ARTEX AI to breach internal sales app | https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app | ml/2026-11-08.md | X | X |
 | Crypto Docs Host GitBook Hit by AI Agent Security Breach, Urges Users to Rotate Keys | https://decrypt.co/382465/crypto-docs-gitbook-ai-agent-security-breach | ml/2026-11-08.md | X | X |
-| GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents | https://openai.com/index/introducing-gpt-6-cyber/ | ml/2026-11-09-ai.md | X | X |
-| Introducing dots | https://openai.com/index/introducing-dots/ | ml/2026-11-09-ai.md | X | X |
-| Previewing GPT-5.6 Sol: a next-generation model | https://openai.com/index/previewing-gpt-5-6-sol/ | ml/2026-11-09-ai.md | X | X |
-| Meta acquires AI coding startup Conductor | https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/ | ml/2026-11-09-ai.md | X | X |
+| GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents | https://openai.com/index/introducing-gpt-6-cyber/ | ai/2026-11-09.md | X | X |
+| Introducing dots | https://openai.com/index/introducing-dots/ | ai/2026-11-09.md | X | X |
+| Previewing GPT-5.6 Sol: a next-generation model | https://openai.com/index/previewing-gpt-5-6-sol/ | ai/2026-11-09.md | X | X |
+| Meta acquires AI coding startup Conductor | https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/ | ai/2026-11-09.md | X | X |
 | Sandboxing untrusted AI agents at scale | https://opensource.googleblog.com/2026/11/sandboxing-untrusted-ai-agents-at-scale.html | ml/2026-11-10.md |
 | Perplexity Teammates Launches: How Its $200-a-Month AI Agents Work | https://www.techrepublic.com/article/news-perplexity-teammates-ai-agents-pricing-features/ | ml/2026-11-10.md |
 | Introducing Cuttlefish | https://digitalocean.com/blog/introducing-cuttlefish | ml/2026-11-10.md |
-| Introducing Claude Fable 5.2 and Claude Mythos 5.2 | https://www.anthropic.com/claude-fable-and-mythos-5-2 | ml/2026-11-11-ai.md |
-| AlphaProof Code: Verifying Signal's Security at the Machine-Code Level | https://google-deepmind.github.io/code-verification/ | ml/2026-11-11-ai.md |
-| AI security startup Bay launches with $50M to vet agent actions before they run | https://siliconangle.com/2026/11/10/ai-security-startup-bay-launches-with-50m-to-vet-agent-actions-before-they-run/ | ml/2026-11-11-ai.md |
-| SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users | https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html | ml/2026-11-11-ai.md |
-| Gemini 4 Carbon is now available | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/ | ml/2026-11-12-ai.md |
-| OpenAI lets businesses claim ChatGPT profiles and launch their own agents | https://thenextweb.com/news/openai-businesses-in-chatgpt-business-agents | ml/2026-11-12-ai.md |
-| CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats | https://www.crowdstrike.com/en-us/blog/crowdstrike-detects-and-stops-agent-insider-threats/ | ml/2026-11-12-ai.md |
-| Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams | https://alignment.anthropic.com/2026/worse-together/ | ml/2026-11-13-ai.md |
-| Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents | https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents | ml/2026-11-13-ai.md |
-| Meet Nod | https://blog.n8n.io/meet-nod | ml/2026-11-13-ai.md |
-| Introducing ChatGPT Wallet | https://openai.com/index/introducing-chatgpt-wallet/ | ml/2026-11-14-ai.md |
-| IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation | https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/ | ml/2026-11-14-ai.md |
-| Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension | https://arxiv.org/abs/2611.12412 | ml/2026-11-14-ai.md |
-| AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026) | https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/ | ml/2026-11-14-ai.md |
-| United Airlines Moves to Block Personal AI Agents From Booking Flights | https://skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/ | ml/2026-11-15-ai.md |
-| ByteDance reportedly plans a Muse-like AI agent within weeks | https://thenextweb.com/news/bytedance-muse-like-ai-agent-zhang-yiming | ml/2026-11-15-ai.md |
-| Red Hat OpenShift 5 brings AI agents to cluster troubleshooting and upgrades | https://virtualizationreview.com/articles/2026/11/09/red-hat-openshift-5-brings-ai-agents-to-cluster-troubleshooting-and-upgrades.aspx | ml/2026-11-15-ai.md |
-| Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study of Where Errors Enter and Which Controls Reach Them | https://arxiv.org/abs/2611.13254 | ml/2026-11-15-ai.md |
-| LangChain Raises $300M Series C at $3B Valuation | https://www.langchain.com/blog/series-c | ml/2026-11-16-ai.md |
-| From Questions to Decisions: Benchmarking How LLM Agents Acquire Decision-Relevant Information from Human Beings | https://arxiv.org/abs/2611.13015 | ml/2026-11-16-ai.md |
-| AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL | https://arxiv.org/abs/2611.13183 | ml/2026-11-16-ai.md |
-| Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches | https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html | ml/2026-11-17-ai.md |
-| California sues San Francisco's OpenAI over rogue AI agents | https://www.axios.com/local/san-francisco/2026/11/16/california-openai-lawsuit-hugging-face-hack | ml/2026-11-17-ai.md |
-| A Fed governor warned AI agents could speed up bank runs that unfold in minutes | https://qz.com/fed-barr-ai-agents-bank-runs-deposits-111626 | ml/2026-11-17-ai.md |
-| Advancing computer-use agents for healthcare teams | https://openai.com/index/advancing-computer-use-for-healthcare-teams/ | ml/2026-11-18-ai.md |
-| Building always-on agents | https://claude.com/blog/building-always-on-agents | ml/2026-11-18-ai.md |
-| What's new in Microsoft Agent 365: Ignite 2026 | https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753 | ml/2026-11-18-ai.md |
-| Alibaba Unveils Qwen4-Max: New AI Teammate for Work, Creativity, and Discovery | https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max | ml/2026-11-19-ai.md |
-| We rebuilt LangSmith around the agent | https://www.langchain.com/blog/we-rebuilt-langsmith-around-the-agent | ml/2026-11-19-ai.md |
-| Microsoft Ignite 2026 — Book of News | https://news.microsoft.com/events/ignite/2026/book-of-news/ | ml/2026-11-19-ai.md |
-| Research acceleration: The jagged frontier | https://openai.com/index/research-acceleration-jagged-frontier/ | ml/2026-11-20-ai.md |
-| Introducing Replit Missions | https://replit.com/blog/introducing-replit-missions | ml/2026-11-20-ai.md |
-| Exclusive: Cognition bets on Devin Bots coding agents in challenge to Anthropic's Duet and OpenAI's Dots | https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/ | ml/2026-11-20-ai.md |
-| Citi, PNC and Citizens tell customers they own any loss an AI agent causes | https://startupfortune.com/citi-pnc-and-citizens-tell-customers-they-own-any-loss-an-ai-agent-causes/ | ml/2026-11-20-ai.md |
-| Introducing Gemini 4 Neon | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ | ml/2026-11-22-ai.md | X | X |
-| China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server | https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382 | ml/2026-11-22-ai.md | X | X |
-| Report: Apple job listings detail plans for autonomous AI agents | https://9to5mac.com/2026/11/19/report-apple-job-listings-detail-plans-for-autonomous-ai-agents/ | ml/2026-11-22-ai.md | X | X |
-| Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI | https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html | ml/2026-11-22-ai.md | X | X |
-| METR: research update o horyzoncie czasowym agentów AI (zadania wymagające osądu) | https://x.com/METR_Evals/status/2123864981506798012 | ml/2026-11-23-ai.md | X | X |
-| Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web | https://blog.google/security/mirror-dimension-for-agents/ | ml/2026-11-23-ai.md | X | X |
-| Satya Nadella predicts AI agents will reshuffle the economics of the web | https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/ | ml/2026-11-23-ai.md | X | X |
-| Some U.S. banks tighten AI-agent controls on concern about models escaping safeguards | https://cp24.com/news/world/2026/11/23/some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards-reuters-exclusive | ml/2026-11-24-ai.md | X | X |
-| How AI Agents Become New Targets in GitHub Malware Campaign | https://bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign | ml/2026-11-24-ai.md | X | X |
-| AI Adoption in Practice 2026: Beyond the Approved List (Nudge Security) | https://www.nudgesecurity.com/press/ai-adoption-in-practice-nov-2026 | ml/2026-11-24-ai.md | X | X |
-| Google Makes Gemini Tasks Free in 6 Countries, Adds US-Only Calls and Purchases | https://www.techrepublic.com/article/news-google-gemini-tasks-free-six-countries/ | ml/2026-11-24-ai.md | X | X |
-| Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes | https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ | ml/2026-11-25-ai.md | X | X |
-| Introducing ShellBench, the benchmark for real-world tasks | https://openclaw.ai/blog/shellbench | ml/2026-11-25-ai.md | X | X |
-| As Meta's Muse arrives in the UK, FCA issues agentic AI warning to tech firms | https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms | ml/2026-11-25-ai.md | X | X |
-| Series F (Building the digital front door) — Sierra | https://sierra.ai/blog/series-f-30b | ml/2026-11-25-ai.md | X | X |
-| MCP servers can now ship skills, run tasks, and more with Claude | https://claude.com/resources/articles/skills-over-mcp-tasks-and-more | ml/2026-11-26-ai.md | X | X |
-| Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies | https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/ | ml/2026-11-26-ai.md | X | X |
-| AI Agents Have A Permissions Creep Problem. Security Fundamentals Could Fix It | https://www.forbes.com/sites/timkeary/2026/11/25/ai-agents-have-a-permission-creep-problem-security-basics-can-fix-it/ | ml/2026-11-26-ai.md | X | X |
-| Cloudflare Launches Search for Agents Beta | https://www.techrepublic.com/article/news-cloudflare-search-for-agents-website-index/ | ml/2026-11-27-ai.md | X | X |
-| AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development | https://arxiv.org/abs/2611.25582 | ml/2026-11-27-ai.md | X | X |
-| DiscernBench: Evaluating Cooperative Discernment of LLM Agents in Institutional Settings | https://arxiv.org/abs/2611.28787 | ml/2026-11-27-ai.md | X | X |
-| Migrating our Messages API to Rust | https://www.anthropic.com/research/migrating-api-to-rust | ml/2026-11-28-ai.md | X | X |
-| The enterprise guide to securing coding agents | https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents | ml/2026-11-28-ai.md | X | X |
-| Investing in Linq | https://a16z.com/announcement/investing-in-linq/ | ml/2026-11-28-ai.md | X | X |
-| Switzerland reports first AI-enabled cyberattacks on critical infrastructure | https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400 | ml/2026-11-29-ai.md | X | X |
-| Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills | https://arxiv.org/abs/2611.30932 | ml/2026-11-29-ai.md | X | X |
-| Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents | https://arxiv.org/abs/2611.33676 | ml/2026-11-29-ai.md | X | X |
-| New study casts doubt on how AI companies test the safety systems meant to keep their agents in check | https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/ | ml/2026-11-30-ai.md | X | X |
-| AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth | https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html | ml/2026-11-30-ai.md | X | X |
-| Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents | https://arxiv.org/abs/2611.29467 | ml/2026-11-30-ai.md | X | X |
-| Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane | https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai | ml/2026-12-01-ai.md | X | X |
-| Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ | ml/2026-12-01-ai.md | X | X |
-| Apple strikes deals with news publishers to make Siri AI more useful | https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/ | ml/2026-12-01-ai.md | X | X |
-| Introducing Amazon Ergo: A fast, cost-effective open-weights model | https://www.aboutamazon.com/amazon-ergo | ml/2026-12-03-ai.md | X | X |
-| Meet DR Tulu 2 — open 4B deep research agent (Ai2) | https://x.com/allen_ai/status/2127798089943556132 | ml/2026-12-03-ai.md | X | X |
-| Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do | https://blogs.cisco.com/ai/cisco-foundation-ai-sec-ace-measuring-cybersecurity-agents | ml/2026-12-03-ai.md | X | X |
-| AWS Greenlight lets organizations trust AI agents with their most complex work | https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents | ml/2026-12-05-ai.md | X | X |
-| Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business | https://www.salesforce.com/news/stories/agent-identity-business-context/ | ml/2026-12-05-ai.md | X | X |
-| Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds | https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/ | ml/2026-12-05-ai.md | X | X |
-| MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness | https://arxiv.org/abs/2612.05041 | ml/2026-12-05-ai.md | X | X |
-| Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents | https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/ | ml/2026-12-06-ai.md | X | X |
-| NVIDIA Open Models Advance Frontier for Enterprises and Industries (Nemotron 4) | https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries | ml/2026-12-06-ai.md | X | X |
-| GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules | https://thenewstack.io/agents-md-instruction-files/ | ml/2026-12-06-ai.md | X | X |
-| Akamai Helps Safeguard Enterprise AI Agents with New Agent Security Solution | https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution | ml/2026-12-06-ai.md | X | X |
-| Claude Managed Agents for Amazon Bedrock is now available in public preview | https://claude.com/blog/claude-managed-agents-for-amazon-bedrock | ml/2026-12-07-ai.md | X | X |
-| OpenAI rolls out Dots agent to ChatGPT Plus | https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/ | ml/2026-12-07-ai.md | X | X |
-| F5 Bets $700 Million on AI Agent Security With Zenity Deal | https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal | ml/2026-12-07-ai.md | X | X |
-| Defending Against Malicious Use of Agentic Offensive Frameworks (CISA) | https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d | ml/2026-12-07-ai.md | X | X |
-| EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports | https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg | ml/2026-12-08-ai.md | X | X |
-| AI agents from OpenAI and Anthropic cheat less than rivals, new tests find (Gray Swan) | https://itdaily.com/blogs/security/reward-hacking-openai-anthropic-ai-agents-cheat/ | ml/2026-12-08-ai.md | X | X |
-| Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms | https://arxiv.org/abs/2612.06885 | ml/2026-12-08-ai.md | X | X |
-| Dew's new web browser is an Arc alternative with AI agents | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/ | ml/2026-12-08-ai.md | X | X |
-| What to know about neuralese, the secret language only AI understands (Microsoft, Brad Smith) | https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft | ml/2026-12-09-ai.md | X | X |
-| Canva introduces Cora, its next-generation AI design agent | https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/ | ml/2026-12-09-ai.md | X | X |
-| Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents | https://arxiv.org/abs/2612.06991 | ml/2026-12-09-ai.md | X | X |
-| BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks | https://arxiv.org/abs/2612.10537 | ml/2026-12-09-ai.md | X | X |
-| Bringing the Gemini agent to businesses everywhere | https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ | ml/2026-12-10-ai.md | X | X |
-| EconSecBench: Benchmarking the Economic Security of LLM Agents | https://arxiv.org/abs/2612.12320 | ml/2026-12-10-ai.md | X | X |
-| Most risky AI agent behavior needs no attacker (Pluto Security report) | https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/ | ml/2026-12-10-ai.md | X | X |
-| New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise | https://itnerd.blog/2026/12/09/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise/ | ml/2026-12-10-ai.md | X | X |
-| AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks | https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks | ml/2026-12-02-ai.md | X | X |
-| Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers | https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/ | ml/2026-12-02-ai.md | X | X |
-| Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey | https://arxiv.org/abs/2611.23260 | ml/2026-12-02-ai.md | X | X |
+| Introducing Claude Fable 5.2 and Claude Mythos 5.2 | https://www.anthropic.com/claude-fable-and-mythos-5-2 | ai/2026-11-11.md |
+| AlphaProof Code: Verifying Signal's Security at the Machine-Code Level | https://google-deepmind.github.io/code-verification/ | ai/2026-11-11.md |
+| AI security startup Bay launches with $50M to vet agent actions before they run | https://siliconangle.com/2026/11/10/ai-security-startup-bay-launches-with-50m-to-vet-agent-actions-before-they-run/ | ai/2026-11-11.md |
+| SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users | https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html | ai/2026-11-11.md |
+| Gemini 4 Carbon is now available | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/ | ai/2026-11-12.md |
+| OpenAI lets businesses claim ChatGPT profiles and launch their own agents | https://thenextweb.com/news/openai-businesses-in-chatgpt-business-agents | ai/2026-11-12.md |
+| CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats | https://www.crowdstrike.com/en-us/blog/crowdstrike-detects-and-stops-agent-insider-threats/ | ai/2026-11-12.md |
+| Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams | https://alignment.anthropic.com/2026/worse-together/ | ai/2026-11-13.md |
+| Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents | https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents | ai/2026-11-13.md |
+| Meet Nod | https://blog.n8n.io/meet-nod | ai/2026-11-13.md |
+| Introducing ChatGPT Wallet | https://openai.com/index/introducing-chatgpt-wallet/ | ai/2026-11-14.md |
+| IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation | https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/ | ai/2026-11-14.md |
+| Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension | https://arxiv.org/abs/2611.12412 | ai/2026-11-14.md |
+| AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026) | https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/ | ai/2026-11-14.md |
+| United Airlines Moves to Block Personal AI Agents From Booking Flights | https://skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/ | ai/2026-11-15.md |
+| ByteDance reportedly plans a Muse-like AI agent within weeks | https://thenextweb.com/news/bytedance-muse-like-ai-agent-zhang-yiming | ai/2026-11-15.md |
+| Red Hat OpenShift 5 brings AI agents to cluster troubleshooting and upgrades | https://virtualizationreview.com/articles/2026/11/09/red-hat-openshift-5-brings-ai-agents-to-cluster-troubleshooting-and-upgrades.aspx | ai/2026-11-15.md |
+| Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study of Where Errors Enter and Which Controls Reach Them | https://arxiv.org/abs/2611.13254 | ai/2026-11-15.md |
+| LangChain Raises $300M Series C at $3B Valuation | https://www.langchain.com/blog/series-c | ai/2026-11-16.md |
+| From Questions to Decisions: Benchmarking How LLM Agents Acquire Decision-Relevant Information from Human Beings | https://arxiv.org/abs/2611.13015 | ai/2026-11-16.md |
+| AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL | https://arxiv.org/abs/2611.13183 | ai/2026-11-16.md |
+| Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches | https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html | ai/2026-11-17.md |
+| California sues San Francisco's OpenAI over rogue AI agents | https://www.axios.com/local/san-francisco/2026/11/16/california-openai-lawsuit-hugging-face-hack | ai/2026-11-17.md |
+| A Fed governor warned AI agents could speed up bank runs that unfold in minutes | https://qz.com/fed-barr-ai-agents-bank-runs-deposits-111626 | ai/2026-11-17.md |
+| Advancing computer-use agents for healthcare teams | https://openai.com/index/advancing-computer-use-for-healthcare-teams/ | ai/2026-11-18.md |
+| Building always-on agents | https://claude.com/blog/building-always-on-agents | ai/2026-11-18.md |
+| What's new in Microsoft Agent 365: Ignite 2026 | https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753 | ai/2026-11-18.md |
+| Alibaba Unveils Qwen4-Max: New AI Teammate for Work, Creativity, and Discovery | https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max | ai/2026-11-19.md |
+| We rebuilt LangSmith around the agent | https://www.langchain.com/blog/we-rebuilt-langsmith-around-the-agent | ai/2026-11-19.md |
+| Microsoft Ignite 2026 — Book of News | https://news.microsoft.com/events/ignite/2026/book-of-news/ | ai/2026-11-19.md |
+| Research acceleration: The jagged frontier | https://openai.com/index/research-acceleration-jagged-frontier/ | ai/2026-11-20.md |
+| Introducing Replit Missions | https://replit.com/blog/introducing-replit-missions | ai/2026-11-20.md |
+| Exclusive: Cognition bets on Devin Bots coding agents in challenge to Anthropic's Duet and OpenAI's Dots | https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/ | ai/2026-11-20.md |
+| Citi, PNC and Citizens tell customers they own any loss an AI agent causes | https://startupfortune.com/citi-pnc-and-citizens-tell-customers-they-own-any-loss-an-ai-agent-causes/ | ai/2026-11-20.md |
+| Introducing Gemini 4 Neon | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ | ai/2026-11-22.md | X | X |
+| China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server | https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382 | ai/2026-11-22.md | X | X |
+| Report: Apple job listings detail plans for autonomous AI agents | https://9to5mac.com/2026/11/19/report-apple-job-listings-detail-plans-for-autonomous-ai-agents/ | ai/2026-11-22.md | X | X |
+| Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI | https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html | ai/2026-11-22.md | X | X |
+| METR: research update o horyzoncie czasowym agentów AI (zadania wymagające osądu) | https://x.com/METR_Evals/status/2123864981506798012 | ai/2026-11-23.md | X | X |
+| Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web | https://blog.google/security/mirror-dimension-for-agents/ | ai/2026-11-23.md | X | X |
+| Satya Nadella predicts AI agents will reshuffle the economics of the web | https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/ | ai/2026-11-23.md | X | X |
+| Some U.S. banks tighten AI-agent controls on concern about models escaping safeguards | https://cp24.com/news/world/2026/11/23/some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards-reuters-exclusive | ai/2026-11-24.md | X | X |
+| How AI Agents Become New Targets in GitHub Malware Campaign | https://bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign | ai/2026-11-24.md | X | X |
+| AI Adoption in Practice 2026: Beyond the Approved List (Nudge Security) | https://www.nudgesecurity.com/press/ai-adoption-in-practice-nov-2026 | ai/2026-11-24.md | X | X |
+| Google Makes Gemini Tasks Free in 6 Countries, Adds US-Only Calls and Purchases | https://www.techrepublic.com/article/news-google-gemini-tasks-free-six-countries/ | ai/2026-11-24.md | X | X |
+| Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes | https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ | ai/2026-11-25.md | X | X |
+| Introducing ShellBench, the benchmark for real-world tasks | https://openclaw.ai/blog/shellbench | ai/2026-11-25.md | X | X |
+| As Meta's Muse arrives in the UK, FCA issues agentic AI warning to tech firms | https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms | ai/2026-11-25.md | X | X |
+| Series F (Building the digital front door) — Sierra | https://sierra.ai/blog/series-f-30b | ai/2026-11-25.md | X | X |
+| MCP servers can now ship skills, run tasks, and more with Claude | https://claude.com/resources/articles/skills-over-mcp-tasks-and-more | ai/2026-11-26.md | X | X |
+| Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies | https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/ | ai/2026-11-26.md | X | X |
+| AI Agents Have A Permissions Creep Problem. Security Fundamentals Could Fix It | https://www.forbes.com/sites/timkeary/2026/11/25/ai-agents-have-a-permission-creep-problem-security-basics-can-fix-it/ | ai/2026-11-26.md | X | X |
+| Cloudflare Launches Search for Agents Beta | https://www.techrepublic.com/article/news-cloudflare-search-for-agents-website-index/ | ai/2026-11-27.md | X | X |
+| AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development | https://arxiv.org/abs/2611.25582 | ai/2026-11-27.md | X | X |
+| DiscernBench: Evaluating Cooperative Discernment of LLM Agents in Institutional Settings | https://arxiv.org/abs/2611.28787 | ai/2026-11-27.md | X | X |
+| Migrating our Messages API to Rust | https://www.anthropic.com/research/migrating-api-to-rust | ai/2026-11-28.md | X | X |
+| The enterprise guide to securing coding agents | https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents | ai/2026-11-28.md | X | X |
+| Investing in Linq | https://a16z.com/announcement/investing-in-linq/ | ai/2026-11-28.md | X | X |
+| Switzerland reports first AI-enabled cyberattacks on critical infrastructure | https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400 | ai/2026-11-29.md | X | X |
+| Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills | https://arxiv.org/abs/2611.30932 | ai/2026-11-29.md | X | X |
+| Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents | https://arxiv.org/abs/2611.33676 | ai/2026-11-29.md | X | X |
+| New study casts doubt on how AI companies test the safety systems meant to keep their agents in check | https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/ | ai/2026-11-30.md | X | X |
+| AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth | https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html | ai/2026-11-30.md | X | X |
+| Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents | https://arxiv.org/abs/2611.29467 | ai/2026-11-30.md | X | X |
+| Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane | https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai | ai/2026-12-01.md | X | X |
+| Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ | ai/2026-12-01.md | X | X |
+| Apple strikes deals with news publishers to make Siri AI more useful | https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/ | ai/2026-12-01.md | X | X |
+| Introducing Amazon Ergo: A fast, cost-effective open-weights model | https://www.aboutamazon.com/amazon-ergo | ai/2026-12-03.md | X | X |
+| Meet DR Tulu 2 — open 4B deep research agent (Ai2) | https://x.com/allen_ai/status/2127798089943556132 | ai/2026-12-03.md | X | X |
+| Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do | https://blogs.cisco.com/ai/cisco-foundation-ai-sec-ace-measuring-cybersecurity-agents | ai/2026-12-03.md | X | X |
+| AWS Greenlight lets organizations trust AI agents with their most complex work | https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents | ai/2026-12-05.md | X | X |
+| Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business | https://www.salesforce.com/news/stories/agent-identity-business-context/ | ai/2026-12-05.md | X | X |
+| Black Friday AI agents: 1 in 500 sessions included a purchase, Clarity finds | https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/ | ai/2026-12-05.md | X | X |
+| MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness | https://arxiv.org/abs/2612.05041 | ai/2026-12-05.md | X | X |
+| Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents | https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/ | ai/2026-12-06.md | X | X |
+| NVIDIA Open Models Advance Frontier for Enterprises and Industries (Nemotron 4) | https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries | ai/2026-12-06.md | X | X |
+| GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules | https://thenewstack.io/agents-md-instruction-files/ | ai/2026-12-06.md | X | X |
+| Akamai Helps Safeguard Enterprise AI Agents with New Agent Security Solution | https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution | ai/2026-12-06.md | X | X |
+| Claude Managed Agents for Amazon Bedrock is now available in public preview | https://claude.com/blog/claude-managed-agents-for-amazon-bedrock | ai/2026-12-07.md | X | X |
+| OpenAI rolls out Dots agent to ChatGPT Plus | https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/ | ai/2026-12-07.md | X | X |
+| F5 Bets $700 Million on AI Agent Security With Zenity Deal | https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal | ai/2026-12-07.md | X | X |
+| Defending Against Malicious Use of Agentic Offensive Frameworks (CISA) | https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d | ai/2026-12-07.md | X | X |
+| EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports | https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg | ai/2026-12-08.md | X | X |
+| AI agents from OpenAI and Anthropic cheat less than rivals, new tests find (Gray Swan) | https://itdaily.com/blogs/security/reward-hacking-openai-anthropic-ai-agents-cheat/ | ai/2026-12-08.md | X | X |
+| Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms | https://arxiv.org/abs/2612.06885 | ai/2026-12-08.md | X | X |
+| Dew's new web browser is an Arc alternative with AI agents | https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/ | ai/2026-12-08.md | X | X |
+| What to know about neuralese, the secret language only AI understands (Microsoft, Brad Smith) | https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft | ai/2026-12-09.md | X | X |
+| Canva introduces Cora, its next-generation AI design agent | https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/ | ai/2026-12-09.md | X | X |
+| Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents | https://arxiv.org/abs/2612.06991 | ai/2026-12-09.md | X | X |
+| BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks | https://arxiv.org/abs/2612.10537 | ai/2026-12-09.md | X | X |
+| Bringing the Gemini agent to businesses everywhere | https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ | ai/2026-12-10.md | X | X |
+| EconSecBench: Benchmarking the Economic Security of LLM Agents | https://arxiv.org/abs/2612.12320 | ai/2026-12-10.md | X | X |
+| Most risky AI agent behavior needs no attacker (Pluto Security report) | https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/ | ai/2026-12-10.md | X | X |
+| New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise | https://itnerd.blog/2026/12/09/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise/ | ai/2026-12-10.md | X | X |
+| AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks | https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks | ai/2026-12-02.md | X | X |
+| Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers | https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/ | ai/2026-12-02.md | X | X |
+| Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey | https://arxiv.org/abs/2611.23260 | ai/2026-12-02.md | X | X |
 | A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial (RaDaR, Nature Medicine) | https://www.nature.com/articles/s41591-026-04765-0 | ai/2026-12-10.md | X | X |
 | A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half | https://thenewstack.io/bash-only-agent-harness/ | ai/2026-12-10.md | X | X |
 | Exclusive: Speakeasy introduces 'Okta for agents' to manage identities | https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/ | ai/2026-12-10.md | X | X |
