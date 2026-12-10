@@ -302,3 +302,8 @@
 | CoDyClust: Constrained Dynamic Clustering for Microblog Streams | https://arxiv.org/abs/2612.12291 | ml/2026-12-10.md |
 | Which ELBO Do We Actually Use? On Posterior Factorizations in Variational Autoencoders with Gaussian Mixture Priors | https://arxiv.org/abs/2612.12847 | ml/2026-12-10.md |
 | FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance | https://arxiv.org/abs/2612.12503 | ml/2026-12-10.md |
+| Parallel $\ell_{2,0}$ Row-Sparse Constrained Subspace Clustering | https://arxiv.org/abs/2612.15068 | ml/2026-12-10.md |
+| Random Perturbations of Data Graphs: A Spectral Approach to Robust Data Embedding | https://arxiv.org/abs/2612.13440 | ml/2026-12-10.md |
+| What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition? | https://arxiv.org/abs/2612.15422 | ml/2026-12-10.md |
+| ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams | https://arxiv.org/abs/2612.13138 | ml/2026-12-10.md |
+| STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy | https://arxiv.org/abs/2612.14300 | ml/2026-12-10.md |
