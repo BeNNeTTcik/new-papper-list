@@ -322,3 +322,15 @@
 | Prediksi Sifat Bug pada Dataset ASF JIRA Menggunakan Kerangka Kerja PSO–Ensemble dan SMOTE–Tomek | https://doi.org/10.63447/jimik.v8i1.2183 | ml/2026-12-05.md |
 | Deep Newton Unfolding Guided Low-Rank Representation for Subspace Clustering | https://arxiv.org/abs/2612.05296 | ml/2026-12-05.md |
 | Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility | https://arxiv.org/abs/2612.04857 | ml/2026-12-05.md |
+| Weighting-Based Strategies for Classification: Analysis and Local Peak Dynamics with CART Trees                            | https://arxiv.org/abs/2610.18037                                            | ml/2026-10-15.md |
+| FALLNEST: Dual-Domain Dataset Condensation of Imbalanced IMU Data for Wearable Fall Detection                              | https://arxiv.org/abs/2610.18260                                            | ml/2026-10-15.md |
+| Neural Supervised Clustering for Learning Individualized Treatment Rules with Many Treatments (NSCF)                       | https://arxiv.org/abs/2610.19104                                            | ml/2026-10-15.md |
+| TopicMerge: A Divide and Conquer Approach to Topic Modeling                                                                | https://arxiv.org/abs/2610.19323                                            | ml/2026-10-15.md |
+| Learning to Select Features with Manifold Deep Unfolding PCA (MDUFS-Net)                                                   | https://arxiv.org/abs/2610.19436                                            | ml/2026-10-15.md |
+| Continual multiple kernel tensor clustering via anchor strategy (CMKTC)                                                   | https://doi.org/10.1007/s13042-026-03309-9                                  | ml/2026-10-25.md |
+| Evolving Federated Density Peak Clustering with Shuffler-Based Anonymization                                              | https://arxiv.org/abs/2610.31211                                            | ml/2026-10-25.md |
+| A posterior probability-guided kernel-space oversampling method for imbalanced rolling bearing health monitoring (Kernel-PAO) | https://doi.org/10.1186/s44147-026-01291-1                                  | ml/2026-10-29.md |
+| Predicting Child-Bicyclist Crash Severity Under Severe Class Imbalance: A Benchmark of XGBoost and Tabular Deep Learning   | https://doi.org/10.1007/s42421-026-00184-2                                  | ml/2026-10-29.md |
+| When uncertainty quantification fails: corrections for selective prediction under clinical class imbalance                 | https://arxiv.org/abs/2610.37561                                            | ml/2026-10-29.md |
+| Weighting disagreements with likelihood for boolean matrix factorization and correlation clustering                        | https://doi.org/10.1007/s10618-026-01278-9                                  | ml/2026-10-29.md |
+| A flexible approach to high-dimensional clustering and classification using mixtures of finite mutually repulsive mixtures | https://arxiv.org/abs/2610.37607                                            | ml/2026-10-29.md |
