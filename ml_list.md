@@ -317,3 +317,8 @@
 | Statistical Perspectives on Mediterranean Precipitation: Power-Law Insights in Hydro-Climatology | https://doi.org/10.1007/s11269-026-04938-z | ml/2026-11-28.md |
 | SkinLesionNet++: a U-Net++ segmentation-aware hybrid CNN–vision transformer framework with CycleGAN augmentation for improved skin cancer classification | https://doi.org/10.1007/s44163-026-02378-7 | ml/2026-11-29.md |
 | Balanced Multi-View Feature Selection via Differential Information Loss and ℓ²_{ln,2}-norm | https://doi.org/10.1109/TKDE.2026.3735205 | ml/2026-11-29.md |
+| Breaking the Feedback Loop: Counterfactual Dual Reallocation for Multimodal Imbalanced Learning | https://arxiv.org/abs/2612.05437 | ml/2026-12-05.md |
+| Evaluasi Dampak SMOTE dan Analisis Kebocoran Data pada Prediksi Cacat Perangkat Lunak Berbasis Extra Trees dan Random Forest (NASA KC1) | https://doi.org/10.58602/jaiti.v4i4.461 | ml/2026-12-05.md |
+| Prediksi Sifat Bug pada Dataset ASF JIRA Menggunakan Kerangka Kerja PSO–Ensemble dan SMOTE–Tomek | https://doi.org/10.63447/jimik.v8i1.2183 | ml/2026-12-05.md |
+| Deep Newton Unfolding Guided Low-Rank Representation for Subspace Clustering | https://arxiv.org/abs/2612.05296 | ml/2026-12-05.md |
+| Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility | https://arxiv.org/abs/2612.04857 | ml/2026-12-05.md |
