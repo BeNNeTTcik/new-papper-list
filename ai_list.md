@@ -270,3 +270,7 @@
 | A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half | https://thenewstack.io/bash-only-agent-harness/ | ai/2026-12-10.md | X | X |
 | Exclusive: Speakeasy introduces 'Okta for agents' to manage identities | https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/ | ai/2026-12-10.md | X | X |
 | AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months | https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/ | ai/2026-12-10.md | X | X |
+| Lumo Code and API: Private AI for coding and building (Proton) | https://proton.me/blog/lumo-code-api | ai/2026-12-11.md | X | X |
+| OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | https://openai.com/index/violence-interventions-in-chatgpt/ | ai/2026-12-11.md | X | X |
+| NemesIIS (CVE-2026-142748): Critical .NET RCE found with help of OpenAI Codex | https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/ | ai/2026-12-11.md | X | X |
+| Recoverable Context Compression for Long-Horizon LLM Agents | https://arxiv.org/abs/2612.12493 | ai/2026-12-11.md | X | X |
