@@ -358,3 +358,7 @@
 | Identifying Time Series with Common Transition Probability Matrices and Similar Regime Inferences in Markov-Switching Models | https://arxiv.org/abs/2612.15400                                          | ml/2026-12-11.md |
 | Activity-Associated Appliance-Load Profiles of European Households from Time-Use Surveys: Multi-Level Clustering, Drivers and Robustness | https://arxiv.org/abs/2612.15046                            | ml/2026-12-11.md |
 | Effect of Training Data Size on Clustering Quality and Runtime: K-Means versus Mini-Batch K-Means on Retail Transactions   | https://doi.org/10.69533/informatech.volume3number2.767                     | ml/2026-12-11.md |
+| Generative Clustering of Irregularly Sampled Time Series with Latent ODEs (L-ODE-GM) | https://arxiv.org/abs/2612.16129 | ml/2026-12-12.md |
+| LTD3: Long-Tailed Dataset Distillation with Diverse Experts | https://arxiv.org/abs/2612.16219 | ml/2026-12-12.md |
+| Hierarchical Calibration via Graph Regularization | https://arxiv.org/abs/2612.17083 | ml/2026-12-12.md |
+| Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification | https://arxiv.org/abs/2612.17253 | ml/2026-12-12.md |
