@@ -122,8 +122,247 @@
 | CIM-Embed: Learning Instruction-Conditioned Multimodal Embeddings for Clustering                                           | https://arxiv.org/abs/2610.21805                                            | ml/2026-10-17.md |
 | Clustering extremal dependence structures via Wasserstein distances between angular measures                               | https://arxiv.org/abs/2610.21931                                            | ml/2026-10-17.md |
 | Geometric Hashing in MPC with Applications to Clustering and Stochastic Embeddings                                         | https://arxiv.org/abs/2610.21371                                            | ml/2026-10-17.md |
-| BFCH-SMOTE: Boundary fusion convex hull synthetic minority oversampling technique                                          | https://doi.org/10.1016/j.neucom.2026.134595                                | ml/2026-10-18.md |
-| Ghost Rate: A pre-training geometric quality diagnostic for synthetic oversampling in imbalanced text classification       | https://doi.org/10.1016/j.asoc.2026.116272                                  | ml/2026-10-18.md |
-| IBUA-BioNER: Integrating Balanced Undersampling and Adaptive Augmentation for Few-Shot Biomedical Named Entity Recognition | https://doi.org/10.22266/ijies2026.1031.01                                   | ml/2026-10-18.md |
-| Improved approximation algorithm for min-max correlation clustering problem with penalties                                 | https://doi.org/10.1007/s10878-026-01496-3                                  | ml/2026-10-18.md |
-| GenOpt-FedGNN: GAN-Augmented Federated Graph Learning for Imbalanced Fraud Detection                                      | https://doi.org/10.1007/s44196-026-01648-7                                  | ml/2026-10-18.md |
+| GenOpt-FedGNN: GAN-Augmented Federated Graph Learning with GWO and ASIO-Inspired Adaptive Aggregation for Imbalanced Fraud Detection| https://doi.org/10.1007/s44196-026-01648-7                                  | ml/2026-10-19.md |
+| Adaptive lightweight intrusion detection system for internet of things and internet of medical things security             | https://doi.org/10.1007/s43926-026-00531-3                                  | ml/2026-10-19.md |
+| A multimetric clustering approach for unbiased categorization of computer science journals                                 | https://doi.org/10.1108/oir-07-2025-0513                                    | ml/2026-10-19.md |
+| An adaptive statistical and clustering-based sensor sleep management framework for energy-efficient IoT networks           | https://doi.org/10.1007/s44163-026-02510-7                                  | ml/2026-10-19.md |
+| Improved approximation algorithm for min-max correlation clustering problem with penalties                                 | https://doi.org/10.1007/s10878-026-01496-3                                  | ml/2026-10-19.md |
+| Where Does Hardness Come From? An Instance Hardness Analysis of Substance-Use Prediction in Brazilian Adolescents           | https://doi.org/10.5753/kdmile.2026.31988                                   | ml/2026-10-20.md |
+| PLC-Embedded Virtual Pressure Sensor with Continual Learning for Mining Tailings Pumping                                    | https://doi.org/10.5753/kdmile.2026.32067                                   | ml/2026-10-20.md |
+| LLM-based Description Enrichment for Short Video Clustering                                                                 | https://doi.org/10.5753/kdmile.2026.32100                                   | ml/2026-10-20.md |
+| A Comparative Evaluation of Embedding Models for Retrieval and Clustering of Brazilian Legislative Amendments               | https://doi.org/10.5753/kdmile.2026.32143                                   | ml/2026-10-20.md |
+| Local data augmentation for imbalanced binary classification                                                               | https://arxiv.org/abs/2610.26418                                            | ml/2026-10-21.md |
+| Using Set Learning to Improve Set-Valued Classifiers on Long-tailed Data                                                   | https://arxiv.org/abs/2610.27443                                            | ml/2026-10-21.md |
+| A Benders decomposition approach for hierarchical k-medoids                                                                | https://arxiv.org/abs/2610.25757                                            | ml/2026-10-21.md |
+| Federated Community Detection in Bipartite Networks (FLICKER / BiFLICKER)                                                  | https://arxiv.org/abs/2610.25997                                            | ml/2026-10-21.md |
+| Swarm-optimized heterogeneous ensemble with quantile regression for small-sample long-tailed prediction (SADA-HEDQF)        | https://doi.org/10.1007/s44443-026-01353-7                                  | ml/2026-10-21.md |
+| MIRULET: An information-guided spatially aware under-sampling strategy for improved binary classification                  | https://doi.org/10.1007/s11227-026-08926-3                                  | ml/2026-10-22.md |
+| INSIGHT: a scalable cluster-based framework with theoretical guarantees for interpretable fraud detection in mixed-feature data | https://doi.org/10.1007/s41060-026-01313-4                              | ml/2026-10-22.md |
+| Co-FDSH: fuzzy deep semantic spectral hypergraph learning for text co-clustering                                           | https://doi.org/10.1007/s11227-026-08942-3                                  | ml/2026-10-22.md |
+| CILA: Confusion-based Instance-wise Logit Adjustment for Long-Tailed Recognition                                           | https://arxiv.org/abs/2610.27728                                            | ml/2026-10-22.md |
+| Classification of imbalanced municipal solid waste image datasets                                                          | https://doi.org/10.1007/s44274-026-01086-4                                  | ml/2026-10-22.md |
+| NEST: Nested Embedding Representation for Multiscale Clustering                                                           | https://arxiv.org/abs/2610.30520                                            | ml/2026-10-23.md |
+| An experimental evaluation of static k-center clustering algorithms on graphs                                             | https://arxiv.org/abs/2610.29781                                            | ml/2026-10-23.md |
+| TRINITY-IDS: a tri-view hybrid architecture with adaptive drift-evidential learning for robust and continual intrusion detection | https://doi.org/10.1007/s10207-026-01344-9                            | ml/2026-10-23.md |
+| Stage aware synthetic generation of high quality human blastocyst images using StyleGAN3 with multi level validation      | https://doi.org/10.1007/s44163-026-02465-9                                  | ml/2026-10-23.md |
+| Bridging the Closed-World Gap: Interpretable Anomaly Detection via a Hybrid TSK-FCM Ensemble on the BETH Dataset          | https://arxiv.org/abs/2610.30576                                            | ml/2026-10-23.md |
+| A Comparative Study of ADASYN and SMOTE-ENN for Class Imbalance in Intrusion Detection Systems                            | https://doi.org/10.47836/pjai.1.1.06                                        | ml/2026-10-24.md |
+| Coresets for k-Means: When Does Uniform Sampling Suffice?                                                                  | https://arxiv.org/abs/2610.31491                                            | ml/2026-10-24.md |
+| HDLouvain: High-Throughput Incremental Clustering for Hyperdimensional Data                                                | https://arxiv.org/abs/2610.30687                                            | ml/2026-10-24.md |
+| Pos4CHD: A Positive-Free Mask-Guided Counterfactual Synthesis Framework for Fetal Congenital Heart Defect Analysis         | https://arxiv.org/abs/2610.31139                                            | ml/2026-10-24.md |
+| ZeroDayDetectAI: unsupervised ensemble autoencoder and clustering based detection of novel and zero-day cyberattacks       | https://doi.org/10.1007/s10791-026-10662-4                                  | ml/2026-10-24.md |
+| Intelligent under-sampled data classification algorithm based on machine learning and KNN                                 | https://doi.org/10.1007/s44163-026-02422-6                                  | ml/2026-10-26.md |
+| Advanced forest image classification using generative adversarial network-based data augmentation                          | https://doi.org/10.1007/s44163-026-02539-8                                  | ml/2026-10-26.md |
+| A deployment-efficient CNN-LSTM framework for real-time malicious traffic detection across heterogeneous, imbalanced, and encrypted network traffic | https://doi.org/10.1007/s44163-026-02550-z                        | ml/2026-10-26.md |
+| Open-World Continuous Human Activity Recognition with Novel Class Discovery (DOW)                                          | https://doi.org/10.1145/3842436.3843804                                     | ml/2026-10-26.md |
+| DrinkLens: Recurring Visual Feature Discovery from In-Situ Drinking Context Photos for Alcohol Use Prediction              | https://doi.org/10.1145/3842657.3842788                                     | ml/2026-10-26.md |
+| Deriving Representative Head-Impact Profiles in Contact Sports: A Shape-Based Clustering Approach                          | https://doi.org/10.4271/09-14-03-0018                                       | ml/2026-10-27.md |
+| Interpreting antiretroviral therapy loss to follow-up predictive models using LIME and SHAP (SMOTENC)                      | https://doi.org/10.1186/s12982-026-03226-w                                  | ml/2026-10-27.md |
+| GREAF: Graph-based Real-time Anomaly Detection via Forecasting for IoT-Enabled Indoor Spaces                               | https://doi.org/10.1145/3842436.3843807                                     | ml/2026-10-27.md |
+| Feature-weighted calibrated tabular explainable AI for heart disease prediction (FWC-TabXAI++)                              | https://doi.org/10.1007/s44163-026-02360-3                                  | ml/2026-10-27.md |
+| Full Collapse Is Suboptimal: Controlled Partial Neural Collapse for Long-Tailed Recognition                                | https://arxiv.org/abs/2610.36460                                            | ml/2026-10-28.md |
+| Normalized Cuts and Data Clustering via Matrix Fractional Programming                                                      | https://arxiv.org/abs/2610.36616                                            | ml/2026-10-28.md |
+| Data clustering method based on stable natural neighborhood-based granular ball generation (SNGB)                          | https://doi.org/10.1108/ijicc-06-2026-0635                                  | ml/2026-10-28.md |
+| Enhancing Deep Learning Model Performance through Data Generation Strategies: Classification of Olive Tree Diseases        | https://arxiv.org/abs/2610.35984                                            | ml/2026-10-28.md |
+| Rethinking Data Imbalance in Class Incremental Surgical Instrument Segmentation (SurgCSS)                                  | https://arxiv.org/abs/2610.34925                                            | ml/2026-10-28.md |
+| CBE: A Complexity-adaptive Boundary-aware Ensemble Method for Imbalanced Data                                             | https://arxiv.org/abs/2610.39466                                            | ml/2026-10-31.md |
+| Zero-Complement Extrapolation: Parameter Recovery and Classification in Severely Imbalanced Logistic Regression            | https://arxiv.org/abs/2610.39194                                            | ml/2026-10-31.md |
+| Rate-Optimal Spectral Likelihood-Ratio Clustering in Stochastic Block Models                                               | https://arxiv.org/abs/2610.40531                                            | ml/2026-10-31.md |
+| Uniform Capacitated Clustering with Few Extra Centers                                                                      | https://arxiv.org/abs/2610.40625                                            | ml/2026-10-31.md |
+| IMRouter: Imbalance-aware Temporal Pattern Routing for LLM-based Time Series Forecasting                                   | https://arxiv.org/abs/2610.39246                                            | ml/2026-10-31.md |
+| Machine Learning Based Detection of Chronic Kidney Disease using Full Blood Count (wpływ momentu zastosowania SMOTE)       | https://doi.org/10.64898/2026.10.27.26366677                                | ml/2026-11-02.md |
+| Graph-Based Mutually Supervised Heterogeneous Ensemble Learning for Class-Imbalance Data (GMSHE)                           | https://doi.org/10.1109/TSMC.2026.3713998                                   | ml/2026-11-02.md |
+| Synergistic Dual Proxies: Enhancing Cohesion and Separability in Deep Graph Clustering (DP-Net)                            | https://doi.org/10.1109/TKDE.2026.3725759                                   | ml/2026-11-02.md |
+| Class-Imbalance-Aware Weighting Approach for Long-Tail Object Detection in Vision-Based IoT Systems                        | https://doi.org/10.1109/JIOT.2026.3717438                                   | ml/2026-11-02.md |
+| A statistical matching approach to handling imbalanced datasets using binary classifiers (StatMatch vs SMOTE)             | https://doi.org/10.1186/s44398-026-00042-9                                  | ml/2026-11-04.md |
+| Kolmogorov-Arnold Networks vs. Multi-Layer Perceptrons: A Rigorous Statistical Benchmark on Clinical Tabular Data         | https://arxiv.org/abs/2611.02856                                            | ml/2026-11-04.md |
+| Malware Clustering in the Wild: Taxonomy, Challenges, and Evaluation Metrics                                              | https://arxiv.org/abs/2611.02380                                            | ml/2026-11-04.md |
+| Discovering Semantic Granularity in Images through Clustering of Pretrained Visual Representations                        | https://arxiv.org/abs/2611.02686                                            | ml/2026-11-04.md |
+| Exact Sum-of-Radii Clustering under Any Constant Stability                                                                | https://arxiv.org/abs/2611.03547                                            | ml/2026-11-04.md |
+| KANN-DBSCAN algorithm for blind channel estimation in NB-IoT                                                               | https://doi.org/10.1007/s43926-026-00542-0                                  | ml/2026-11-09.md |
+| PRISM: Predictive and Interpretable Multi-Omics Integration for Clinical Outcome Modeling                                  | https://doi.org/10.1145/3840471.3842596                                     | ml/2026-11-09.md |
+| PC-YOLO: Small-target Face Detection with P2 Head and Gradient Re-balanced Scale-aware CIoU Loss                           | https://doi.org/10.1145/3841192.3841754                                     | ml/2026-11-09.md |
+| Context-Aware Semi-Supervised Classification of Defensive Screen Coverage in Professional Basketball                       | https://doi.org/10.1145/3841455.3841520                                     | ml/2026-11-09.md |
+| Guiding Data Allocation for Robust Subpopulation Generalization                                                            | https://arxiv.org/abs/2611.12884                                            | ml/2026-11-11.md |
+| QuACS: Bridging the Synthetic-to-Real Gap for Fine-Grained Recognition under Extreme Data Scarcity                        | https://doi.org/10.1145/3767308.3835023                                     | ml/2026-11-11.md |
+| Robust Hierarchical Contrastive Learning for Multi-view Clustering with Imbalanced Views (RCHMC-IV)                       | https://doi.org/10.1145/3767308.3835270                                     | ml/2026-11-11.md |
+| DateGBC: Deep Fuzzy Granular-Ball Clustering via Adaptive Topology Evolution for Unsupervised Image Segmentation           | https://doi.org/10.1145/3767308.3835374                                     | ml/2026-11-11.md |
+| stMRPC: Decoding Spatial Transcriptomics with Multimodal Rebalancing and Perspective-aware Clustering                     | https://doi.org/10.1145/3767308.3836254                                     | ml/2026-11-11.md |
+| A scalable edge-intelligent spectral clustering framework with random binning features for wireless sensor networks | https://doi.org/10.1007/s10791-026-10720-x | ml/2026-11-12.md |
+| MixCurv: Geometry-Aware Multimodal Clustering with Mixed-Curvature Experts | https://doi.org/10.1145/3767308.3835948 | ml/2026-11-12.md |
+| Exploring Data Augmentation for Stroke Severity Prediction: How Generative AI Enhances EEG Signal Classification (SMOTE/ADASYN vs WGAN-GP) | https://doi.org/10.64898/2026.11.09.26367632 | ml/2026-11-12.md |
+| An intelligent cost-sensitive ensemble framework (XG-Boost, random forest) for credit risk forecasting using imbalanced behavioural data | https://doi.org/10.1007/s43546-026-01568-w | ml/2026-11-12.md |
+| Robust universum relative density intuitionistic fuzzy kernel weighted extreme learning machine for imbalanced data (URDIFKWELM) | https://doi.org/10.1007/s13042-026-03363-3 | ml/2026-11-12.md |
+| Local-structure-aware fuzzy matrix self-enhancement for reliable clustering ensembles in pattern analysis | https://doi.org/10.1007/s10044-026-01802-z | ml/2026-11-13.md |
+| Sample or pixel: a critical metric issue in industrial defect detection | https://doi.org/10.1007/s10044-026-01805-w | ml/2026-11-13.md |
+| Hybrid Quantum-Classical Intrusion Detection under Severe Class Imbalance: A Controlled Comparison with a Classical Counterpart | https://doi.org/10.1007/s42979-026-05444-0 | ml/2026-11-13.md |
+| Trustworthy DINOv2-based skin lesion classification with uncertainty quantification and robust learning from limited medical images | https://doi.org/10.1007/s10791-026-10748-z | ml/2026-11-13.md |
+| Research on intelligent evaluation system of program algorithms used in IT development process (adaptacyjna klasteryzacja hierarchiczna vs K-means/DEC/DAEGC) | https://doi.org/10.1007/s10791-026-10744-3 | ml/2026-11-13.md |
+| ORCA: Orthogonal Residual Consensus Alignment for Multi-View Clustering | https://arxiv.org/abs/2611.16749 | ml/2026-11-14.md |
+| MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI | https://arxiv.org/abs/2611.17199 | ml/2026-11-14.md |
+| Comparative Evaluation of Machine Learning Models for Credit Card Approval Prediction Using Class Imbalance Handling Methods in the PyCaret AutoML Framework (SMOTE vs random undersampling) | https://doi.org/10.35870/jtik.v11i1.7884 | ml/2026-11-14.md |
+| Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics | https://arxiv.org/abs/2611.16460 | ml/2026-11-14.md |
+| A Topology-Feature Disentangled Deep Clustering Method for scRNA-seq Based on Graph-to-MLP Distillation (scAdaG2M) | https://doi.org/10.1093/bioinformatics/btag827 | ml/2026-11-15.md |
+| scHiCGNN: Per-Chromosome Graph Attention for Single-Cell Hi-C Clustering | https://doi.org/10.1093/bioadv/vbag338 | ml/2026-11-15.md |
+| A Standardized Training and Evaluation Protocol for Sequential Fraud Detection | https://doi.org/10.1145/3858063.3858860 | ml/2026-11-15.md |
+| Hybrid stacking and logistic regression meta-model for credit card fraud detection using SMOTE and multiple machine learning algorithms | https://doi.org/10.1038/s41598-026-73942-5 | ml/2026-11-15.md |
+| Enhancing IoT intrusion detection using an LSTM-based deep learning model with GAN and explainable AI (SMOTE vs GAN) | https://doi.org/10.1007/s44163-026-02657-3 | ml/2026-11-15.md |
+| CGGS: Confidence-Guided Graph Sampling for Scalable GNN Fraud Detection on Imbalanced Financial Networks | https://doi.org/10.1145/3858063.3858896 | ml/2026-11-16.md |
+| Performance comparison of ML algorithms for liver disease prediction (SMOTE + RF/LightGBM) | https://doi.org/10.55670/fpll.fdtai.2.2.5 | ml/2026-11-16.md |
+| Spatial–temporal machine learning for traffic violation type prediction: a case study in Qatar | https://doi.org/10.55670/fpll.futech.5.4.22 | ml/2026-11-16.md |
+| Unsupervised machine learning identifies early stage breast cancer subclasses from aberrant glycogene expression | https://doi.org/10.1007/s44371-026-01070-0 | ml/2026-11-16.md |
+| Local Mobility and Global Position-Aware Stabilized Clustering and Graph-Based Routing for Mobile WSN (LMGPA) | https://doi.org/10.1109/JIOT.2026.3730453 | ml/2026-11-16.md |
+| When Does Oversampling Help? A Decision Framework for Imbalanced Data Streams Under Label Delay and Concept Drift | https://arxiv.org/abs/2611.17981 | ml/2026-11-17.md |
+| Small Is Not Dead: Distance-Aware Cluster Revival for e-means | https://arxiv.org/abs/2611.18238 | ml/2026-11-17.md |
+| TAP-FL: A Two-Stage Adaptive Personalized Federated Learning Framework for Intrusion Detection | https://doi.org/10.1109/JIOT.2026.3725735 | ml/2026-11-17.md |
+| What Balanced Accuracy Cannot Identify in Neural-Signal Decoding under Test-Time Adaptation | https://arxiv.org/abs/2611.17925 | ml/2026-11-17.md |
+| Leakage-aware federated-style simulation for fraud risk prediction in AI-enabled FinTech platforms | https://doi.org/10.55670/fpll.futech.5.4.9 | ml/2026-11-17.md |
+| FWB-SMOTE: feature-weighted borderline synthetic minority oversampling technique for class imbalance problems | https://doi.org/10.1007/s10586-026-06659-9 | ml/2026-11-18.md |
+| FH-Sampling: Frequency-aware Hypergraph-driven Oversampling for Imbalanced Time-Series Classification | https://arxiv.org/abs/2611.20991 | ml/2026-11-18.md |
+| When is Uniform Sampling Optimal? Coresets for Distributional Clustering | https://arxiv.org/abs/2611.20641 | ml/2026-11-18.md |
+| Defect-Aware Masked Autoencoders for Unsupervised Clustering of Steel Surface Defects | https://arxiv.org/abs/2611.20645 | ml/2026-11-18.md |
+| Two Counterexamples for e-means | https://arxiv.org/abs/2611.22065 | ml/2026-11-19.md |
+| On the velocity range limitation of DBSCAN for event-based particle tracking and a proposed solution | https://arxiv.org/abs/2611.22702 | ml/2026-11-19.md |
+| Automated Annotation-Free Synthetic Data Generation for Underwater Litter Detection: A Comparison of Generative Approaches | https://arxiv.org/abs/2611.23037 | ml/2026-11-19.md |
+| Credit card fraud detection through feature reduction and stacking under class imbalance | https://doi.org/10.1007/s44163-026-02732-9 | ml/2026-11-19.md |
+| DSADiff: Data Structure-Aware Diffusion for Crystal Structure Prediction via Mitigating Complexity- and Imbalance-Induced Biases | https://arxiv.org/abs/2611.22050 | ml/2026-11-19.md |
+| DAL: Dynamic Angular Loss for Imbalanced Medical Image Classification | https://arxiv.org/abs/2611.24597 | ml/2026-11-20.md |
+| Rare-Tail Statistics For Learning Biased Gaussian Halfspaces with Label Noise | https://arxiv.org/abs/2611.24181 | ml/2026-11-20.md |
+| PriTabICL: Differentially Private Tabular In-Context Learning with Task-Aligned Cluster-Wise Synthesis | https://arxiv.org/abs/2611.25073 | ml/2026-11-20.md |
+| Fast and Memory-Light Evaluation of Density-Based Clusterings with the DISCO Index in R | https://arxiv.org/abs/2611.25114 | ml/2026-11-20.md |
+| The low-degree sample complexity of clustering Gaussian mixtures with more groups than dimensions | https://arxiv.org/abs/2611.25163 | ml/2026-11-20.md |
+| Subexponential Algorithms for Continuous Euclidean k-Means in Subpolylogarithmic Dimension | https://arxiv.org/abs/2611.25305 | ml/2026-11-21.md |
+| Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance | https://arxiv.org/abs/2611.25342 | ml/2026-11-21.md |
+| Loss-Guided Tsetlin Machines: Making the Learning Objective Explicit | https://arxiv.org/abs/2611.26114 | ml/2026-11-21.md |
+| Local Clustering Tests and Botnet Localization in Sparse Random Geometric Networks | https://arxiv.org/abs/2611.26487 | ml/2026-11-21.md |
+| A Unified Unfolding and Slide-Vector Model for Asymmetric Dissimilarities via Clustered Lasso | https://arxiv.org/abs/2611.25701 | ml/2026-11-21.md |
+| Tsallis Entropy-Regularized Yang-Type Fuzzy c-Directions (TYFCD) — rozmyte klastrowanie danych kierunkowych przy nierównych rozmiarach klastrów | https://doi.org/10.20965/jaciii.2026.p2037 | ml/2026-11-22.md |
+| Less Federation, More Personalization: One-Shot Multi-View Clustering for Federated Fall Detection | https://doi.org/10.1145/3842721.3850110 | ml/2026-11-22.md |
+| High-Speed Railway Train Delay Prediction Based on Improved CTGAN Generative Data Fusion | https://doi.org/10.20965/jaciii.2026.p1884 | ml/2026-11-22.md |
+| A Continual Self-Supervised Learning Framework Using a Decoder and a Clustering-Based Data Selection Method | https://doi.org/10.20965/jaciii.2026.p1846 | ml/2026-11-22.md |
+| Topology-Aware Sparse Attention for Intrusion Detection in Communication Networks | https://doi.org/10.1145/3842721.3850226 | ml/2026-11-22.md |
+| A t-SNE approach to visualising scenario-dependent coherent generator clusters | https://doi.org/10.1515/ijeeps-2026-0439 | ml/2026-11-23.md |
+| Semantic-preserving time-frequency data augmentation based on modified stockwell transform for fault diagnosis under imbalanced data conditions | https://doi.org/10.1007/s11760-026-05899-x | ml/2026-11-23.md |
+| Benchmarking fidelity, utility, realism, and privacy tradeoffs among generative models for synthetic neonatal clinical tabular data | https://doi.org/10.1007/s44163-026-02764-1 | ml/2026-11-23.md |
+| Time to Protection in Federated Intrusion Detection on Jetson Orin Nano Clusters | https://doi.org/10.1145/3842721.3850111 | ml/2026-11-23.md |
+| An optimized HHO-DenMune model for accurate and stable software defect prediction across diverse datasets | https://doi.org/10.1007/s10515-026-00709-7 | ml/2026-11-24.md |
+| The Comparative Analysis of Hybrid Sampling, EasyEnsemble, and SVM-SMOTE Performance for Imbalanced Data Based on Bayesian Optimization | https://doi.org/10.18860/cauchy.v11i2.42968 | ml/2026-11-24.md |
+| DynCoCluster for scalable real time parallel co clustering recommendation systems | https://doi.org/10.1007/s10791-026-10850-2 | ml/2026-11-24.md |
+| Improved Fuzzy C-Means Driving Style Recognition Based on Trajectory Feature Extraction | https://doi.org/10.1007/s13177-026-00739-1 | ml/2026-11-24.md |
+| Adaptive Sample Equilibrium and Confidence-Gated Triplet Learning for Robust Unsupervised Person Re-Identification | https://doi.org/10.1109/JIOT.2026.3734924 | ml/2026-11-24.md |
+| Revealing Geometry under Strong Noise: Spectral Embeddings and Clustering via Random Geometric Graphs | https://arxiv.org/abs/2611.31047 | ml/2026-11-25.md |
+| K-Midranks: A robust clustering algorithm for heavy-tailed data with applications to spectroscopy and finance | https://arxiv.org/abs/2611.30953 | ml/2026-11-25.md |
+| An iterative three-way Fuzzy C-means clustering algorithm based on membership-degree distributions | https://doi.org/10.1007/s44443-026-01430-x | ml/2026-11-25.md |
+| Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles | https://arxiv.org/abs/2611.30390 | ml/2026-11-25.md |
+| Comparative Analysis of Machine Learning Classifiers for Lightweight IoT Intrusion Detection Using Feature Reduction (random undersampling CICIoT2023) | https://arxiv.org/abs/2611.29869 | ml/2026-11-25.md |
+| On the Effectiveness of Resampling for Supervised Graph Anomaly Detection | https://arxiv.org/abs/2611.32598 | ml/2026-11-26.md |
+| PHM-ensemble: Scalable and Stable Probabilistic Multiresolution Clustering via Ensemble Density Estimation | https://arxiv.org/abs/2611.32945 | ml/2026-11-26.md |
+| Latent Class Mixed Model Variational Autoencoders for Scalable Phenotyping of Health Trajectories | https://arxiv.org/abs/2611.32391 | ml/2026-11-26.md |
+| Toward Interpretable Clustering for Distinguishing Traveler Profiles | https://doi.org/10.1007/s42421-026-00187-z | ml/2026-11-26.md |
+| SurgGenesis: A Generative Surgical World Model for Future-Aware Surgical Understanding | https://arxiv.org/abs/2611.32054 | ml/2026-11-26.md |
+| QS-ENN: Dataset-dependent Quantum Resampling for Imbalanced Medical Data under Exact-statevector Simulation | https://doi.org/10.22266/ijies2026.1130.79 | ml/2026-11-30.md |
+| Hydroclimatic Regionalization in Indonesia: A Comparative Study of Fuzzy C-Means and Gaussian Mixture Models | https://doi.org/10.18860/cauchy.v11i2.45896 | ml/2026-11-30.md |
+| Missing data recovery in chronic disease analytics using IKPFCM: interval-based kernel possibilistic fuzzy clustering framework | https://doi.org/10.1007/s12530-026-09906-x | ml/2026-11-30.md |
+| Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carlo Denoising | https://doi.org/10.1145/3829340.3842233 | ml/2026-11-30.md |
+| A Thematic Mapping Approach to Stunting Segmentation in Indonesia by Province Using Finite Mixture Partial Least Squares Method | https://doi.org/10.18860/cauchy.v11i2.45527 | ml/2026-11-30.md |
+| Fast Bipartite Graph Clustering | https://doi.org/10.1109/TKDE.2026.3734593 | ml/2026-12-02.md |
+| Clean Graph Reconstruction on Grassmann Manifold for Multiview Clustering | https://doi.org/10.1109/JIOT.2026.3735369 | ml/2026-12-02.md |
+| Dynamic oversampling and generative techniques for enhanced credit card fraud detection | https://doi.org/10.11591/ijai.v15.i6.pp5925-5935 | ml/2026-12-02.md |
+| Feature selection and class balancing for breast cancer classification using ribonucleic acid sequencing data | https://doi.org/10.11591/ijai.v15.i6.pp5900-5911 | ml/2026-12-02.md |
+| Center Contrastive Long-Tailed Hashing for Unsupervised Remote Sensing Image Retrieval | https://doi.org/10.1109/TBDATA.2026.3718726 | ml/2026-12-02.md |
+| Prior Shift in Disguise: Rethinking the Evaluation of Data Augmentation for Rare-Attack Network Intrusion Detection | https://arxiv.org/abs/2612.00810 | ml/2026-12-03.md |
+| Addressing class imbalance in credit card fraud detection using Mahalanobis-based undersampling of extreme observations | https://doi.org/10.1016/j.heliyon.2026.e45763 | ml/2026-12-03.md |
+| Dual-stage autoencoder and density clustering for unsupervised cloud intrusion detection | https://doi.org/10.11591/eei.v15i6.14121 | ml/2026-12-03.md |
+| Internal and External Verification Assisted Deep Clustering Network for Unsupervised Multimodal Fake News Detection | https://doi.org/10.1109/TBDATA.2026.3725875 | ml/2026-12-03.md |
+| Decoupled Propagation–Sharpening Symmetric Nonnegative Matrix Factorization for Multiview Clustering | https://doi.org/10.1109/JIOT.2026.3738768 | ml/2026-12-03.md |
+| Clustering Gaussian Mixtures With Missing Data: Computational and Statistical Thresholds | https://arxiv.org/abs/2612.03565 | ml/2026-12-04.md |
+| v-Means: A Visible and Explainable Clustering Algorithm | https://arxiv.org/abs/2612.02951 | ml/2026-12-04.md |
+| A Systematization of Synthetic Network Data Augmentation | https://arxiv.org/abs/2612.03911 | ml/2026-12-04.md |
+| Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | https://arxiv.org/abs/2612.03742 | ml/2026-12-04.md |
+| Blood-Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain | https://doi.org/10.1021/acs.jcim.6c01528 | ml/2026-12-04.md |
+| Taroc: Pinpointing Carpet-Bombing DDoS via Prefix-Hierarchy Aggregation | https://doi.org/10.1145/3843179.3858040 | ml/2026-12-06.md |
+| Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges | https://doi.org/10.54878/9bv6m266 | ml/2026-12-06.md |
+| IoT device behaviour profiling using ML-driven network traffic analysis | https://doi.org/10.1108/IJPCC-05-2026-0303 | ml/2026-12-06.md |
+| Thalamic Volume and Alzheimer's Disease Classification in ADNI: A Hypothesis-Generating MRI-Genetics Analysis under Class-Imbalance Correction | https://doi.org/10.64898/2026.12.03.26369580 | ml/2026-12-07.md |
+| Mixed-methods clustering of multi-source data to identify population subgroups based on BMI-associated variables | https://doi.org/10.1007/s41060-026-01360-x | ml/2026-12-07.md |
+| Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus | https://doi.org/10.1016/j.jfma.2026.11.045 | ml/2026-12-07.md |
+| Long-tail learning with context-aware re-sampling (CARE) | https://doi.org/10.1007/s11704-025-50835-w | ml/2026-12-08.md |
+| Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models | https://arxiv.org/abs/2612.08448 | ml/2026-12-08.md |
+| Feature Extraction-Based Model to Enhance Data Clustering Performance Using a Metaheuristic Algorithm | https://doi.org/10.5815/ijisa.2026.06.04 | ml/2026-12-08.md |
+| Engineering a Real-time Decision Support Framework for Child Protection: A Hybrid Deep Learning Approach with Microservice Architecture | https://doi.org/10.5815/ijisa.2026.06.02 | ml/2026-12-08.md |
+| Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking | https://arxiv.org/abs/2612.08629 | ml/2026-12-08.md |
+| DTA: Decoupled Two-Stage Vision-Language Alignment Method for Long-Tailed Dermoscopic Skin Lesion Classification | https://arxiv.org/abs/2612.10675 | ml/2026-12-09.md |
+| Consensus Clustering: Online and Fully Dynamic | https://arxiv.org/abs/2612.11343 | ml/2026-12-09.md |
+| LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets | https://arxiv.org/abs/2612.11072 | ml/2026-12-09.md |
+| Dynamic Consistent Proportionally Fair Clustering | https://arxiv.org/abs/2612.10239 | ml/2026-12-09.md |
+| A supervised learning filter for column selection in column generation-and-enumeration algorithm | https://arxiv.org/abs/2612.11297 | ml/2026-12-09.md |
+| Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering | https://arxiv.org/abs/2612.13181 | ml/2026-12-10.md |
+| CoDyClust: Constrained Dynamic Clustering for Microblog Streams | https://arxiv.org/abs/2612.12291 | ml/2026-12-10.md |
+| Which ELBO Do We Actually Use? On Posterior Factorizations in Variational Autoencoders with Gaussian Mixture Priors | https://arxiv.org/abs/2612.12847 | ml/2026-12-10.md |
+| FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance | https://arxiv.org/abs/2612.12503 | ml/2026-12-10.md |
+| Parallel $\ell_{2,0}$ Row-Sparse Constrained Subspace Clustering | https://arxiv.org/abs/2612.15068 | ml/2026-12-10.md |
+| Random Perturbations of Data Graphs: A Spectral Approach to Robust Data Embedding | https://arxiv.org/abs/2612.13440 | ml/2026-12-10.md |
+| What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition? | https://arxiv.org/abs/2612.15422 | ml/2026-12-10.md |
+| ReHedge: Replay-Enhanced Hedge for Active Learning Under Audited Annotation Budgets on Imbalanced Drifting Streams | https://arxiv.org/abs/2612.13138 | ml/2026-12-10.md |
+| STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy | https://arxiv.org/abs/2612.14300 | ml/2026-12-10.md |
+| SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached | https://arxiv.org/abs/2611.34511 | ml/2026-11-27.md |
+| CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport | https://arxiv.org/abs/2611.34012 | ml/2026-11-27.md |
+| From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events | https://arxiv.org/abs/2611.34858 | ml/2026-11-27.md |
+| Using waveform types, discrete Sobolev distances, and trend compatibility to cluster short time series of clinical data | https://arxiv.org/abs/2611.33623 | ml/2026-11-27.md |
+| How resampling method can help us: Improving the Delta model | https://arxiv.org/abs/2611.34137 | ml/2026-11-27.md |
+| Effects of Training Sample Size and Class Imbalance on Deep Learning-Based Short-Term Crash Risk Prediction on an Interurban Expressway | https://doi.org/10.1007/s13177-026-00730-w | ml/2026-11-28.md |
+| Household SARS-CoV-2 secondary transmission risk prediction for Swedish national register data using TabPFN with SHAP-based explainability | https://doi.org/10.1038/s41598-026-81330-2 | ml/2026-11-28.md |
+| Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation | https://doi.org/10.1007/s11042-026-21994-0 | ml/2026-11-28.md |
+| A comparative study of temporal modeling for large-scale Vietnamese isolated sign language recognition | https://doi.org/10.1007/s10791-026-10903-6 | ml/2026-11-28.md |
+| Statistical Perspectives on Mediterranean Precipitation: Power-Law Insights in Hydro-Climatology | https://doi.org/10.1007/s11269-026-04938-z | ml/2026-11-28.md |
+| SkinLesionNet++: a U-Net++ segmentation-aware hybrid CNN–vision transformer framework with CycleGAN augmentation for improved skin cancer classification | https://doi.org/10.1007/s44163-026-02378-7 | ml/2026-11-29.md |
+| Balanced Multi-View Feature Selection via Differential Information Loss and ℓ²_{ln,2}-norm | https://doi.org/10.1109/TKDE.2026.3735205 | ml/2026-11-29.md |
+| Breaking the Feedback Loop: Counterfactual Dual Reallocation for Multimodal Imbalanced Learning | https://arxiv.org/abs/2612.05437 | ml/2026-12-05.md |
+| Evaluasi Dampak SMOTE dan Analisis Kebocoran Data pada Prediksi Cacat Perangkat Lunak Berbasis Extra Trees dan Random Forest (NASA KC1) | https://doi.org/10.58602/jaiti.v4i4.461 | ml/2026-12-05.md |
+| Prediksi Sifat Bug pada Dataset ASF JIRA Menggunakan Kerangka Kerja PSO–Ensemble dan SMOTE–Tomek | https://doi.org/10.63447/jimik.v8i1.2183 | ml/2026-12-05.md |
+| Deep Newton Unfolding Guided Low-Rank Representation for Subspace Clustering | https://arxiv.org/abs/2612.05296 | ml/2026-12-05.md |
+| Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility | https://arxiv.org/abs/2612.04857 | ml/2026-12-05.md |
+| Weighting-Based Strategies for Classification: Analysis and Local Peak Dynamics with CART Trees                            | https://arxiv.org/abs/2610.18037                                            | ml/2026-10-15.md |
+| FALLNEST: Dual-Domain Dataset Condensation of Imbalanced IMU Data for Wearable Fall Detection                              | https://arxiv.org/abs/2610.18260                                            | ml/2026-10-15.md |
+| Neural Supervised Clustering for Learning Individualized Treatment Rules with Many Treatments (NSCF)                       | https://arxiv.org/abs/2610.19104                                            | ml/2026-10-15.md |
+| TopicMerge: A Divide and Conquer Approach to Topic Modeling                                                                | https://arxiv.org/abs/2610.19323                                            | ml/2026-10-15.md |
+| Learning to Select Features with Manifold Deep Unfolding PCA (MDUFS-Net)                                                   | https://arxiv.org/abs/2610.19436                                            | ml/2026-10-15.md |
+| Continual multiple kernel tensor clustering via anchor strategy (CMKTC)                                                   | https://doi.org/10.1007/s13042-026-03309-9                                  | ml/2026-10-25.md |
+| Evolving Federated Density Peak Clustering with Shuffler-Based Anonymization                                              | https://arxiv.org/abs/2610.31211                                            | ml/2026-10-25.md |
+| A posterior probability-guided kernel-space oversampling method for imbalanced rolling bearing health monitoring (Kernel-PAO) | https://doi.org/10.1186/s44147-026-01291-1                                  | ml/2026-10-29.md |
+| Predicting Child-Bicyclist Crash Severity Under Severe Class Imbalance: A Benchmark of XGBoost and Tabular Deep Learning   | https://doi.org/10.1007/s42421-026-00184-2                                  | ml/2026-10-29.md |
+| When uncertainty quantification fails: corrections for selective prediction under clinical class imbalance                 | https://arxiv.org/abs/2610.37561                                            | ml/2026-10-29.md |
+| Weighting disagreements with likelihood for boolean matrix factorization and correlation clustering                        | https://doi.org/10.1007/s10618-026-01278-9                                  | ml/2026-10-29.md |
+| A flexible approach to high-dimensional clustering and classification using mixtures of finite mutually repulsive mixtures | https://arxiv.org/abs/2610.37607                                            | ml/2026-10-29.md |
+| Kernel-Level Noise and Redundancy Robust Multiple Kernel K-Means Clustering (KNR-MKKM)                                    | https://doi.org/10.1145/3767308.3836591                                     | ml/2026-11-10-ml.md |
+| LNAHC: Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut                                 | https://doi.org/10.1145/3767308.3835661                                     | ml/2026-11-10-ml.md |
+| Agri-Cure: Curriculum Remedy Unlocks GRPO for Imbalanced Agricultural Disease Reasoning                                   | https://doi.org/10.1145/3767308.3836538                                     | ml/2026-11-10-ml.md |
+| From Modality Suppression to Synergistic Routing for Balanced Multimodal Learning                                         | https://doi.org/10.1145/3767308.3836242                                     | ml/2026-11-10-ml.md |
+| scProfiterole: Clustering of Single-Cell Proteomic Data Using Graph Contrastive Learning via Spectral Filters                             | https://doi.org/10.1177/15578666261491608                                   | ml/2026-10-11-ml.md |
+| Explainable machine learning models for AI enabled credit scoring and financial inclusion in emerging markets                             | https://doi.org/10.1007/s44163-026-02392-9                                  | ml/2026-10-11-ml.md |
+| Unified Joint Semi-Supervised Non-Negative Matrix Factorization for Multi-View Data Clustering                            | https://doi.org/10.1109/TMC.2026.3709098                                    | ml/2026-10-30-ml.md |
+| Hard and Soft GMM-EM for Overlapping Protein Complex Detection Across Five Disease-Specific PPI Networks                  | https://doi.org/10.15408/jti.v19i2.52476                                    | ml/2026-10-30-ml.md |
+| Disagreement-Aware Multi-View Clustering With Permutation-Aligned Anchor Graphs (DAMVC)                                    | https://doi.org/10.1109/TCSVT.2026.3722550                                  | ml/2026-11-01-ml.md |
+| Weather-Aware Feeder Fault Prediction Based on Graph Learning With Synthetic Rare Event Generation (GCN-cGAN)              | https://doi.org/10.1109/TSG.2026.3705483                                    | ml/2026-11-01-ml.md |
+| Ensemble Machine Learning Frameworks for Coronary Artery Disease Classification: A Systematic Review                       | https://doi.org/10.65138/ijmdes.2026.v5i11.317                              | ml/2026-11-01-ml.md |
+| A Generalized Sparse Fuzzy Clustering Framework with Automated Cluster Cardinality Estimation Ability (GSFC)               | https://arxiv.org/abs/2611.00159                                            | ml/2026-11-03-ml.md |
+| k-Center under Weak and Strong Distance Oracles with an Application to Minimum Sum of Radii Clustering                     | https://arxiv.org/abs/2611.00461                                            | ml/2026-11-03-ml.md |
+| TopoMix: Continuous Spatial Mixing for Long-Tailed Data Augmentation                                                       | https://arxiv.org/abs/2611.00047                                            | ml/2026-11-03-ml.md |
+| Circumpolar Wall-to-Wall Detection of Retrogressive Thaw Slumps with Scarce Labels and Extreme Class Imbalance             | https://arxiv.org/abs/2611.00046                                            | ml/2026-11-03-ml.md |
+| A Sparse Batchwise Deformable Attention Module for Damage Detection Under Imbalanced Data (SBDA)                           | https://doi.org/10.1109/JIOT.2026.3726692                                   | ml/2026-11-03-ml.md |
+| BFCH-SMOTE: Boundary fusion convex hull synthetic minority oversampling technique                                          | https://doi.org/10.1016/j.neucom.2026.134595                                | ml/2026-10-18-ml.md |
+| Ghost Rate: A pre-training geometric quality diagnostic for synthetic oversampling in imbalanced text classification       | https://doi.org/10.1016/j.asoc.2026.116272                                  | ml/2026-10-18-ml.md |
+| IBUA-BioNER: Integrating Balanced Undersampling and Adaptive Augmentation for Few-Shot Biomedical Named Entity Recognition | https://doi.org/10.22266/ijies2026.1031.01                                   | ml/2026-10-18-ml.md |
+| From Diagnosis to Repair: An Empirical Study of Weight-Space Programming                                                  | https://arxiv.org/abs/2612.14947                                            | ml/2026-12-11.md |
+| Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI                                                         | https://arxiv.org/abs/2612.15165                                            | ml/2026-12-11.md |
+| Identifying Time Series with Common Transition Probability Matrices and Similar Regime Inferences in Markov-Switching Models | https://arxiv.org/abs/2612.15400                                          | ml/2026-12-11.md |
+| Activity-Associated Appliance-Load Profiles of European Households from Time-Use Surveys: Multi-Level Clustering, Drivers and Robustness | https://arxiv.org/abs/2612.15046                            | ml/2026-12-11.md |
+| Effect of Training Data Size on Clustering Quality and Runtime: K-Means versus Mini-Batch K-Means on Retail Transactions   | https://doi.org/10.69533/informatech.volume3number2.767                     | ml/2026-12-11.md |
+| Generative Clustering of Irregularly Sampled Time Series with Latent ODEs (L-ODE-GM) | https://arxiv.org/abs/2612.16129 | ml/2026-12-12.md |
+| LTD3: Long-Tailed Dataset Distillation with Diverse Experts | https://arxiv.org/abs/2612.16219 | ml/2026-12-12.md |
+| Hierarchical Calibration via Graph Regularization | https://arxiv.org/abs/2612.17083 | ml/2026-12-12.md |
+| Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification | https://arxiv.org/abs/2612.17253 | ml/2026-12-12.md |
+| A Fast and Scalable Clustering Framework for Atom Probe Tomography via YOLOv11 Segmentation | https://doi.org/10.1093/mam/ozag133 | ml/2026-12-13.md |
+| Multiclass subsurface damage detection in concrete bridges with transformer-based conditional GAN | https://doi.org/10.1108/ijbpa-11-2025-0303 | ml/2026-12-13.md |
+| Patterns of lifestyle and environmental exposures and the risk of female infertility: a latent class analysis | https://doi.org/10.7189/jogh.16.04333 | ml/2026-12-13.md |
+| A systematic literature review and novel categorization of multi-class classification algorithms | https://doi.org/10.1007/s12530-026-09905-y | ml/2026-12-13.md |
