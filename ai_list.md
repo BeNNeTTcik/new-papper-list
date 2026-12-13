@@ -277,3 +277,7 @@
 | OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode | https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode | ai/2026-12-12.md | X | X |
 | Anthropic raises automated AI research risk to "uncertain" after internal "Model 7" crosses warning threshold | https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/ | ai/2026-12-12.md | X | X |
 | Anthropic finally ends the wait-list for its proactive Claude Duet AI agent | https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app | ai/2026-12-12.md | X | X |
+| Understanding the acceleration in AI capabilities (Anthropic) | https://www.anthropic.com/research/acceleration-in-ai-capabilities | ai/2026-12-13.md | X | X |
+| Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | https://arxiv.org/abs/2612.17333 | ai/2026-12-13.md | X | X |
+| FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | https://arxiv.org/abs/2612.17241 | ai/2026-12-13.md | X | X |
+| Databricks launches Genie for Financial Services to tie AI agents to a firm's own data | https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/ | ai/2026-12-13.md | X | X |
