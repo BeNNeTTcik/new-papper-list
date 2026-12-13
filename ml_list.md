@@ -362,3 +362,7 @@
 | LTD3: Long-Tailed Dataset Distillation with Diverse Experts | https://arxiv.org/abs/2612.16219 | ml/2026-12-12.md |
 | Hierarchical Calibration via Graph Regularization | https://arxiv.org/abs/2612.17083 | ml/2026-12-12.md |
 | Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification | https://arxiv.org/abs/2612.17253 | ml/2026-12-12.md |
+| A Fast and Scalable Clustering Framework for Atom Probe Tomography via YOLOv11 Segmentation | https://doi.org/10.1093/mam/ozag133 | ml/2026-12-13.md |
+| Multiclass subsurface damage detection in concrete bridges with transformer-based conditional GAN | https://doi.org/10.1108/ijbpa-11-2025-0303 | ml/2026-12-13.md |
+| Patterns of lifestyle and environmental exposures and the risk of female infertility: a latent class analysis | https://doi.org/10.7189/jogh.16.04333 | ml/2026-12-13.md |
+| A systematic literature review and novel categorization of multi-class classification algorithms | https://doi.org/10.1007/s12530-026-09905-y | ml/2026-12-13.md |
