@@ -366,3 +366,7 @@
 | Multiclass subsurface damage detection in concrete bridges with transformer-based conditional GAN | https://doi.org/10.1108/ijbpa-11-2025-0303 | ml/2026-12-13.md |
 | Patterns of lifestyle and environmental exposures and the risk of female infertility: a latent class analysis | https://doi.org/10.7189/jogh.16.04333 | ml/2026-12-13.md |
 | A systematic literature review and novel categorization of multi-class classification algorithms | https://doi.org/10.1007/s12530-026-09905-y | ml/2026-12-13.md |
+| Imputation Sensitivity and Robustness of Student Clustering in Higher Education Data | https://doi.org/10.17013/wjis.v3i4.74 | ml/2026-12-14.md |
+| HSTCP++: Hybrid Semantic-Topic Clustering with exPlainability – A Malicious Content Detection Framework in Social Networks | https://doi.org/10.58346/jowua.2026.i4.199 | ml/2026-12-14.md |
+| Imbalance-Aware Soft-Voting Ensemble for Dependable 34-Class Intrusion Detection in Wireless IoT Networks Using CICIoT2023 | https://doi.org/10.58346/jowua.2026.i4.146 | ml/2026-12-14.md |
+| A Generative AI Powered Synthetic Data Augmentation Scheme for Rare Event Detection in Industrial WSNs | https://doi.org/10.58346/jowua.2026.i4.178 | ml/2026-12-14.md |
