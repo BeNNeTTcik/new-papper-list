@@ -281,3 +281,7 @@
 | Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? | https://arxiv.org/abs/2612.17333 | ai/2026-12-13.md | X | X |
 | FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning | https://arxiv.org/abs/2612.17241 | ai/2026-12-13.md | X | X |
 | Databricks launches Genie for Financial Services to tie AI agents to a firm's own data | https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/ | ai/2026-12-13.md | X | X |
+| Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked | https://arxiv.org/abs/2612.16607 | ai/2026-12-14.md | X | X |
+| Can a Language Model Lose Its Global Workspace Without Changing Its Behavior? | https://arxiv.org/abs/2612.15303 | ai/2026-12-14.md | X | X |
+| Raising the bar on quality in Gemini Notebook (Gemini 4) | https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/ | ai/2026-12-14.md | X | X |
+| NAVER's AI Agent 'Bud' Set to Launch as Early as Dec. 16 | https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16 | ai/2026-12-14.md | X | X |
