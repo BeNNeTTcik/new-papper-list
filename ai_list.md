@@ -285,3 +285,6 @@
 | Can a Language Model Lose Its Global Workspace Without Changing Its Behavior? | https://arxiv.org/abs/2612.15303 | ai/2026-12-14.md | X | X |
 | Raising the bar on quality in Gemini Notebook (Gemini 4) | https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/ | ai/2026-12-14.md | X | X |
 | NAVER's AI Agent 'Bud' Set to Launch as Early as Dec. 16 | https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16 | ai/2026-12-14.md | X | X |
+| Google releases new Gemini agent, major Gemini Live upgrade (free Agent tab) | https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/ | ai/2026-12-15.md | X | X |
+| AI agent Instinct rolls out its own app ahead of WhatsApp removal | https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/ | ai/2026-12-15.md | X | X |
+| Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems | https://arxiv.org/abs/2612.17184 | ai/2026-12-15.md | X | X |
