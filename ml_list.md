@@ -370,3 +370,8 @@
 | HSTCP++: Hybrid Semantic-Topic Clustering with exPlainability – A Malicious Content Detection Framework in Social Networks | https://doi.org/10.58346/jowua.2026.i4.199 | ml/2026-12-14.md |
 | Imbalance-Aware Soft-Voting Ensemble for Dependable 34-Class Intrusion Detection in Wireless IoT Networks Using CICIoT2023 | https://doi.org/10.58346/jowua.2026.i4.146 | ml/2026-12-14.md |
 | A Generative AI Powered Synthetic Data Augmentation Scheme for Rare Event Detection in Industrial WSNs | https://doi.org/10.58346/jowua.2026.i4.178 | ml/2026-12-14.md |
+| A Three-Stage Progressive Credit Risk Assessment Framework for Supply Chain Finance Based on Three-Way Decision and Ensemble Learning | https://doi.org/10.17559/tv-20251219003221 | ml/2026-12-15.md |
+| Toward Precision Connectomics: Individualized Parcellation Provides More Reliable and Behaviorally Relevant Brain Network Representations | https://doi.org/10.1002/hbm.70716 | ml/2026-12-15.md |
+| Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030 | https://doi.org/10.64898/2026.12.10.26370199 | ml/2026-12-15.md |
+| ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities | https://doi.org/10.1145/3801927.3858651 | ml/2026-12-15.md |
+| Exploring supervised and unsupervised methods for brain tumor segmentation in MRI images | https://doi.org/10.59277/romrepphys.2026.78.606 | ml/2026-12-15.md |
