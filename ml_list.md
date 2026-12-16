@@ -375,3 +375,7 @@
 | Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030 | https://doi.org/10.64898/2026.12.10.26370199 | ml/2026-12-15.md |
 | ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities | https://doi.org/10.1145/3801927.3858651 | ml/2026-12-15.md |
 | Exploring supervised and unsupervised methods for brain tumor segmentation in MRI images | https://doi.org/10.59277/romrepphys.2026.78.606 | ml/2026-12-15.md |
+| Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance | https://arxiv.org/abs/2612.21832 | ml/2026-12-16.md |
+| Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection | https://arxiv.org/abs/2612.21365 | ml/2026-12-16.md |
+| RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models | https://arxiv.org/abs/2612.21646 | ml/2026-12-16.md |
+| Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra | https://doi.org/10.1021/acs.analchem.6c03596 | ml/2026-12-16.md |
