@@ -288,3 +288,6 @@
 | Google releases new Gemini agent, major Gemini Live upgrade (free Agent tab) | https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/ | ai/2026-12-15.md | X | X |
 | AI agent Instinct rolls out its own app ahead of WhatsApp removal | https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/ | ai/2026-12-15.md | X | X |
 | Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems | https://arxiv.org/abs/2612.17184 | ai/2026-12-15.md | X | X |
+| Evidence from scaling agents at Anthropic (43,000 internal agents) | https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf | ai/2026-12-16.md | X | X |
+| DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control | https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control | ai/2026-12-16.md | X | X |
+| Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents | https://arxiv.org/abs/2612.21511 | ai/2026-12-16.md | X | X |
