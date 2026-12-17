@@ -291,3 +291,5 @@
 | Evidence from scaling agents at Anthropic (43,000 internal agents) | https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf | ai/2026-12-16.md | X | X |
 | DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control | https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control | ai/2026-12-16.md | X | X |
 | Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents | https://arxiv.org/abs/2612.21511 | ai/2026-12-16.md | X | X |
+| Meet Skydive — OpenAI voice/text computer control for ChatGPT on Mac | https://openai.com/index/meet-skydive/ | ai/2026-12-17.md | X | X |
+| Policy principles for embedding independent evaluators in frontier AI companies (Anthropic) | https://www.anthropic.com/news/policy-principles-embedded-evaluators | ai/2026-12-17.md | X | X |
