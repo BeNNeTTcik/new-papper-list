@@ -379,3 +379,8 @@
 | Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection | https://arxiv.org/abs/2612.21365 | ml/2026-12-16.md |
 | RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models | https://arxiv.org/abs/2612.21646 | ml/2026-12-16.md |
 | Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra | https://doi.org/10.1021/acs.analchem.6c03596 | ml/2026-12-16.md |
+| Hogwild Hartigan k-means Clustering | https://arxiv.org/abs/2612.24756 | ml/2026-12-17.md |
+| FATE-GCD: Auditing How Re-Clustering Changes Method Comparisons in Generalized Category Discovery | https://arxiv.org/abs/2612.24202 | ml/2026-12-17.md |
+| Gaussian Mixture Models with Distinct Mean and Covariance Prototypes | https://arxiv.org/abs/2612.24973 | ml/2026-12-17.md |
+| EGRGC: Evidence-Gated Reference Group Consistency for Long-Tailed Deep Metric Learning | https://arxiv.org/abs/2612.23949 | ml/2026-12-17.md |
+| SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment | https://arxiv.org/abs/2612.24339 | ml/2026-12-17.md |
