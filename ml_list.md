@@ -384,3 +384,8 @@
 | Gaussian Mixture Models with Distinct Mean and Covariance Prototypes | https://arxiv.org/abs/2612.24973 | ml/2026-12-17.md |
 | EGRGC: Evidence-Gated Reference Group Consistency for Long-Tailed Deep Metric Learning | https://arxiv.org/abs/2612.23949 | ml/2026-12-17.md |
 | SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment | https://arxiv.org/abs/2612.24339 | ml/2026-12-17.md |
+| Density Gradient-Guided Clustering (DGGC): Learning Reusable Neural Potentials for Mode Seeking in High Dimensions | https://arxiv.org/abs/2612.26906 | ml/2026-12-18.md |
+| Distribution Matching for Long-tailed Dataset Distillation (LTDM) | https://arxiv.org/abs/2612.26322 | ml/2026-12-18.md |
+| The Blessing of Low Dimensionality for (k,z)-Clustering | https://arxiv.org/abs/2612.27002 | ml/2026-12-18.md |
+| A data-centric approach to privacy preserving EM clustering | https://doi.org/10.1007/s10618-026-01291-y | ml/2026-12-18.md |
+| NLC²: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome | https://arxiv.org/abs/2612.26301 | ml/2026-12-18.md |
