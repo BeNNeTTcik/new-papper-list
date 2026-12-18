@@ -280,7 +280,7 @@
 | A Systematization of Synthetic Network Data Augmentation | https://arxiv.org/abs/2612.03911 | ml/2026-12-04.md |
 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | https://arxiv.org/abs/2612.03742 | ml/2026-12-04.md |
 | Blood-Brain Barrier Exclusion (BBBX) Score: Designing Drugs That Do Not Enter the Brain | https://doi.org/10.1021/acs.jcim.6c01528 | ml/2026-12-04.md |
-| Taroc: Pinpointing Carpet-Bombing DDoS via Prefix-Hierarchy Aggregation | https://doi.org/10.1145/3843179.3858040 | ml/2026-12-06.md | X |
+| Taroc: Pinpointing Carpet-Bombing DDoS via Prefix-Hierarchy Aggregation | https://doi.org/10.1145/3843179.3858040 | ml/2026-12-06.md | X | X |
 | Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges | https://doi.org/10.54878/9bv6m266 | ml/2026-12-06.md |
 | IoT device behaviour profiling using ML-driven network traffic analysis | https://doi.org/10.1108/IJPCC-05-2026-0303 | ml/2026-12-06.md |
 | Thalamic Volume and Alzheimer's Disease Classification in ADNI: A Hypothesis-Generating MRI-Genetics Analysis under Class-Imbalance Correction | https://doi.org/10.64898/2026.12.03.26369580 | ml/2026-12-07.md |
@@ -288,9 +288,9 @@
 | Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus | https://doi.org/10.1016/j.jfma.2026.11.045 | ml/2026-12-07.md |
 | Long-tail learning with context-aware re-sampling (CARE) | https://doi.org/10.1007/s11704-025-50835-w | ml/2026-12-08.md |
 | Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models | https://arxiv.org/abs/2612.08448 | ml/2026-12-08.md |
-| Feature Extraction-Based Model to Enhance Data Clustering Performance Using a Metaheuristic Algorithm | https://doi.org/10.5815/ijisa.2026.06.04 | ml/2026-12-08.md | X |
+| Feature Extraction-Based Model to Enhance Data Clustering Performance Using a Metaheuristic Algorithm | https://doi.org/10.5815/ijisa.2026.06.04 | ml/2026-12-08.md | X | X |
 | Engineering a Real-time Decision Support Framework for Child Protection: A Hybrid Deep Learning Approach with Microservice Architecture | https://doi.org/10.5815/ijisa.2026.06.02 | ml/2026-12-08.md |
-| Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking | https://arxiv.org/abs/2612.08629 | ml/2026-12-08.md | X |
+| Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking | https://arxiv.org/abs/2612.08629 | ml/2026-12-08.md | X | X |
 | DTA: Decoupled Two-Stage Vision-Language Alignment Method for Long-Tailed Dermoscopic Skin Lesion Classification | https://arxiv.org/abs/2612.10675 | ml/2026-12-09.md |
 | Consensus Clustering: Online and Fully Dynamic | https://arxiv.org/abs/2612.11343 | ml/2026-12-09.md |
 | LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets | https://arxiv.org/abs/2612.11072 | ml/2026-12-09.md |
@@ -357,7 +357,7 @@
 | Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI                                                         | https://arxiv.org/abs/2612.15165                                            | ml/2026-12-11.md |
 | Identifying Time Series with Common Transition Probability Matrices and Similar Regime Inferences in Markov-Switching Models | https://arxiv.org/abs/2612.15400                                          | ml/2026-12-11.md |
 | Activity-Associated Appliance-Load Profiles of European Households from Time-Use Surveys: Multi-Level Clustering, Drivers and Robustness | https://arxiv.org/abs/2612.15046                            | ml/2026-12-11.md |
-| Effect of Training Data Size on Clustering Quality and Runtime: K-Means versus Mini-Batch K-Means on Retail Transactions   | https://doi.org/10.69533/informatech.volume3number2.767                     | ml/2026-12-11.md | X |
+| Effect of Training Data Size on Clustering Quality and Runtime: K-Means versus Mini-Batch K-Means on Retail Transactions   | https://doi.org/10.69533/informatech.volume3number2.767                     | ml/2026-12-11.md | X | X |
 | Generative Clustering of Irregularly Sampled Time Series with Latent ODEs (L-ODE-GM) | https://arxiv.org/abs/2612.16129 | ml/2026-12-12.md |
 | LTD3: Long-Tailed Dataset Distillation with Diverse Experts | https://arxiv.org/abs/2612.16219 | ml/2026-12-12.md |
 | Hierarchical Calibration via Graph Regularization | https://arxiv.org/abs/2612.17083 | ml/2026-12-12.md |
@@ -367,15 +367,15 @@
 | Patterns of lifestyle and environmental exposures and the risk of female infertility: a latent class analysis | https://doi.org/10.7189/jogh.16.04333 | ml/2026-12-13.md |
 | A systematic literature review and novel categorization of multi-class classification algorithms | https://doi.org/10.1007/s12530-026-09905-y | ml/2026-12-13.md |
 | Imputation Sensitivity and Robustness of Student Clustering in Higher Education Data | https://doi.org/10.17013/wjis.v3i4.74 | ml/2026-12-14.md |
-| HSTCP++: Hybrid Semantic-Topic Clustering with exPlainability – A Malicious Content Detection Framework in Social Networks | https://doi.org/10.58346/jowua.2026.i4.199 | ml/2026-12-14.md | X |
+| HSTCP++: Hybrid Semantic-Topic Clustering with exPlainability – A Malicious Content Detection Framework in Social Networks | https://doi.org/10.58346/jowua.2026.i4.199 | ml/2026-12-14.md | X | X |
 | Imbalance-Aware Soft-Voting Ensemble for Dependable 34-Class Intrusion Detection in Wireless IoT Networks Using CICIoT2023 | https://doi.org/10.58346/jowua.2026.i4.146 | ml/2026-12-14.md |
 | A Generative AI Powered Synthetic Data Augmentation Scheme for Rare Event Detection in Industrial WSNs | https://doi.org/10.58346/jowua.2026.i4.178 | ml/2026-12-14.md |
-| A Three-Stage Progressive Credit Risk Assessment Framework for Supply Chain Finance Based on Three-Way Decision and Ensemble Learning | https://doi.org/10.17559/tv-20251219003221 | ml/2026-12-15.md | X |
-| Toward Precision Connectomics: Individualized Parcellation Provides More Reliable and Behaviorally Relevant Brain Network Representations | https://doi.org/10.1002/hbm.70716 | ml/2026-12-15.md | X |
+| A Three-Stage Progressive Credit Risk Assessment Framework for Supply Chain Finance Based on Three-Way Decision and Ensemble Learning | https://doi.org/10.17559/tv-20251219003221 | ml/2026-12-15.md | X | X |
+| Toward Precision Connectomics: Individualized Parcellation Provides More Reliable and Behaviorally Relevant Brain Network Representations | https://doi.org/10.1002/hbm.70716 | ml/2026-12-15.md | X | X |
 | Sociodemographic phenotypes of colorectal cancer deaths in Brazil identified by unsupervised machine learning, with projections of mortality to 2030 | https://doi.org/10.64898/2026.12.10.26370199 | ml/2026-12-15.md |
 | ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities | https://doi.org/10.1145/3801927.3858651 | ml/2026-12-15.md |
 | Exploring supervised and unsupervised methods for brain tumor segmentation in MRI images | https://doi.org/10.59277/romrepphys.2026.78.606 | ml/2026-12-15.md |
-| Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance | https://arxiv.org/abs/2612.21832 | ml/2026-12-16.md | X |
+| Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance | https://arxiv.org/abs/2612.21832 | ml/2026-12-16.md | X | X |
 | Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection | https://arxiv.org/abs/2612.21365 | ml/2026-12-16.md |
 | RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models | https://arxiv.org/abs/2612.21646 | ml/2026-12-16.md |
 | Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra | https://doi.org/10.1021/acs.analchem.6c03596 | ml/2026-12-16.md |
