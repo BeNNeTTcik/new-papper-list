@@ -293,3 +293,7 @@
 | Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents | https://arxiv.org/abs/2612.21511 | ai/2026-12-16.md | X | X |
 | Meet Skydive — OpenAI voice/text computer control for ChatGPT on Mac | https://openai.com/index/meet-skydive/ | ai/2026-12-17.md | X | X |
 | Policy principles for embedding independent evaluators in frontier AI companies (Anthropic) | https://www.anthropic.com/news/policy-principles-embedded-evaluators | ai/2026-12-17.md | X | X |
+| Claude Conjectures: Anthropic releases hundreds of AI biology conjectures and $100M for testing (Nature) | https://www.nature.com/articles/d41586-026-04156-y | ai/2026-12-18.md | X | X |
+| Introducing Gemini Titanium for frontier cyber defense (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ | ai/2026-12-18.md | X | X |
+| Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ | ai/2026-12-18.md | X | X |
+| Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution | https://arxiv.org/abs/2612.22756 | ai/2026-12-18.md | X | X |
