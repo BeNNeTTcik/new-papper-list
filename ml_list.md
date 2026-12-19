@@ -389,3 +389,8 @@
 | The Blessing of Low Dimensionality for (k,z)-Clustering | https://arxiv.org/abs/2612.27002 | ml/2026-12-18.md |
 | A data-centric approach to privacy preserving EM clustering | https://doi.org/10.1007/s10618-026-01291-y | ml/2026-12-18.md |
 | NLC²: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome | https://arxiv.org/abs/2612.26301 | ml/2026-12-18.md |
+| DUET: Dual-Axis View Differentiation for Deep Graph Clustering | https://arxiv.org/abs/2612.28483 | ml/2026-12-19.md |
+| Fast Local Graph Clustering via $\ell_1$ Diffusion | https://arxiv.org/abs/2612.29304 | ml/2026-12-19.md |
+| Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance | https://arxiv.org/abs/2612.28197 | ml/2026-12-19.md |
+| Fast Neighborhood-Based Oversampling for Imbalanced Multivariate Time-Series in Intrusion Detection | https://doi.org/10.1109/TNSM.2026.3760065 | ml/2026-12-19.md |
+| Tail2Drive: A Collaborative Benchmark for Long-Tail Driving | https://arxiv.org/abs/2612.29206 | ml/2026-12-19.md |
