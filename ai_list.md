@@ -297,3 +297,7 @@
 | Introducing Gemini Titanium for frontier cyber defense (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ | ai/2026-12-18.md | X | X |
 | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ | ai/2026-12-18.md | X | X |
 | Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution | https://arxiv.org/abs/2612.22756 | ai/2026-12-18.md | X | X |
+| Mistral 5: Nano and Flash (open-weight preview) | https://mistral.ai/news/mistral-5/ | ai/2026-12-19.md | X | X |
+| Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation | https://arxiv.org/abs/2612.27331 | ai/2026-12-19.md | X | X |
+| States sue AI companies, seeking halt to new models (Axios) | https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai | ai/2026-12-19.md | X | X |
+| Microsoft and Amazon join Trump's voluntary AI safety pact (CNBC) | https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html | ai/2026-12-19.md | X | X |
