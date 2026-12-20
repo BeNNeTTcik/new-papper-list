@@ -301,3 +301,7 @@
 | Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation | https://arxiv.org/abs/2612.27331 | ai/2026-12-19.md | X | X |
 | States sue AI companies, seeking halt to new models (Axios) | https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai | ai/2026-12-19.md | X | X |
 | Microsoft and Amazon join Trump's voluntary AI safety pact (CNBC) | https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html | ai/2026-12-19.md | X | X |
+| Advancing the Model Hardware Standard with Arm (Anthropic) | https://www.anthropic.com/news/model-hardware-standard-arm | ai/2026-12-20.md | X | X |
+| OpenAI proposes a new federal agency for AI oversight (Nextgov) | https://nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797 | ai/2026-12-20.md | X | X |
+| AI agents at Fortune 500 firms download packages via "skill rotsquatting" (Bloom Security) | https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html | ai/2026-12-20.md | X | X |
+| Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | https://arxiv.org/abs/2612.02421 | ai/2026-12-20.md | X | X |
