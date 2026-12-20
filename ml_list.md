@@ -394,3 +394,7 @@
 | Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance | https://arxiv.org/abs/2612.28197 | ml/2026-12-19.md |
 | Fast Neighborhood-Based Oversampling for Imbalanced Multivariate Time-Series in Intrusion Detection | https://doi.org/10.1109/TNSM.2026.3760065 | ml/2026-12-19.md |
 | Tail2Drive: A Collaborative Benchmark for Long-Tail Driving | https://arxiv.org/abs/2612.29206 | ml/2026-12-19.md |
+| Dynamic Class-Conditional Diffusion Adaptation for Class-Imbalanced Cross-Machine Machining State Recognition | https://doi.org/10.1061/ajrua6.rueng-2104 | ml/2026-12-20.md |
+| A Preference-Aware Data Augmentation and DNN Optimization Framework for Multi-Stage DoS Detection in Power SCADA Systems | https://doi.org/10.1109/TICPS.2026.3750061 | ml/2026-12-20.md |
+| Multicollinearity differentially affects multivariate clustering methods for common bean parent selection | https://doi.org/10.1590/1678-992x-2025-0162 | ml/2026-12-20.md |
+| A Federated, Scalable, and Lightweight Intrusion Detection System for Wi-Fi Edge Networks | https://doi.org/10.1109/TNSM.2026.3759911 | ml/2026-12-20.md |
