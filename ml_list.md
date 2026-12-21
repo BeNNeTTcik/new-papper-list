@@ -398,3 +398,8 @@
 | A Preference-Aware Data Augmentation and DNN Optimization Framework for Multi-Stage DoS Detection in Power SCADA Systems | https://doi.org/10.1109/TICPS.2026.3750061 | ml/2026-12-20.md |
 | Multicollinearity differentially affects multivariate clustering methods for common bean parent selection | https://doi.org/10.1590/1678-992x-2025-0162 | ml/2026-12-20.md |
 | A Federated, Scalable, and Lightweight Intrusion Detection System for Wi-Fi Edge Networks | https://doi.org/10.1109/TNSM.2026.3759911 | ml/2026-12-20.md |
+| Convergence of interpolation-based oversampling (Theoretical Convergence of SMOTE-Generated Samples) | https://doi.org/10.1016/j.neucom.2026.135956 | ml/2026-12-21.md |
+| Cluster-aware, noise-robust oversampling for defect prediction: An empirical dissection of MAHAKIL's design assumptions | https://doi.org/10.1016/j.eswa.2026.135475 | ml/2026-12-21.md |
+| Decision-boundary aware undersampling via Adversarial Influence for imbalanced software defect prediction | https://doi.org/10.1016/j.jss.2026.113105 | ml/2026-12-21.md |
+| Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness | https://arxiv.org/abs/2612.28242 | ml/2026-12-21.md |
+| Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold | https://arxiv.org/abs/2612.29319 | ml/2026-12-21.md |
