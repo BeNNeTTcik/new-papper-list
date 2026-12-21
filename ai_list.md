@@ -305,3 +305,7 @@
 | OpenAI proposes a new federal agency for AI oversight (Nextgov) | https://nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797 | ai/2026-12-20.md | X | X |
 | AI agents at Fortune 500 firms download packages via "skill rotsquatting" (Bloom Security) | https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html | ai/2026-12-20.md | X | X |
 | Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | https://arxiv.org/abs/2612.02421 | ai/2026-12-20.md | X | X |
+| Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI) | https://openai.com/index/human-oversight-of-ai-research/ | ai/2026-12-21.md | X | X |
+| Anthropic to block Claude users from AI pretraining research while exempting its own labs (The Decoder) | https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/ | ai/2026-12-21.md | X | X |
+| Introducing Gemini Helium (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ | ai/2026-12-21.md | X | X |
+| Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs | https://arxiv.org/abs/2612.27474 | ai/2026-12-21.md | X | X |
