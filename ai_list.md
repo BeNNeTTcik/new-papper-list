@@ -309,3 +309,8 @@
 | Anthropic to block Claude users from AI pretraining research while exempting its own labs (The Decoder) | https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/ | ai/2026-12-21.md | X | X |
 | Introducing Gemini Helium (Google) | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ | ai/2026-12-21.md | X | X |
 | Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs | https://arxiv.org/abs/2612.27474 | ai/2026-12-21.md | X | X |
+| Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 | ai/2026-12-22.md | X | X |
+| Introducing OpenAI Voyager (GPT-Ada) | https://openai.com/index/voyager/ | ai/2026-12-22.md | X | X |
+| Anthropic says its newest model may be able to game its safety tests (The Next Web) | https://thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7 | ai/2026-12-22.md | X | X |
+| EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | https://arxiv.org/abs/2612.29183 | ai/2026-12-22.md | X | X |
+| Pentagon embraces generative AI but results remain unclear, review says (Military Times) | https://www.militarytimes.com/news/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/ | ai/2026-12-22.md | X | X |
