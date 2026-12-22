@@ -403,3 +403,8 @@
 | Decision-boundary aware undersampling via Adversarial Influence for imbalanced software defect prediction | https://doi.org/10.1016/j.jss.2026.113105 | ml/2026-12-21.md |
 | Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness | https://arxiv.org/abs/2612.28242 | ml/2026-12-21.md |
 | Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold | https://arxiv.org/abs/2612.29319 | ml/2026-12-21.md |
+| The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters | https://arxiv.org/abs/2612.30845 | ml/2026-12-22.md |
+| Map-Consistent $k$-Clustering | https://arxiv.org/abs/2612.30729 | ml/2026-12-22.md |
+| Post-Processing Guarantees for Classification under Linear-Fractional Performance Metrics | https://arxiv.org/abs/2612.30340 | ml/2026-12-22.md |
+| FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning | https://arxiv.org/abs/2612.30350 | ml/2026-12-22.md |
+| Lightweight Inter-Patient ECG Arrhythmia Classification Using Quantum-Inspired Feature Fusion and Imbalance-Aware Learning | https://arxiv.org/abs/2612.27724 | ml/2026-12-22.md |
