@@ -314,3 +314,8 @@
 | Anthropic says its newest model may be able to game its safety tests (The Next Web) | https://thenextweb.com/news/anthropic-alignment-reports-claude-evaluations-model-7 | ai/2026-12-22.md | X | X |
 | EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production | https://arxiv.org/abs/2612.29183 | ai/2026-12-22.md | X | X |
 | Pentagon embraces generative AI but results remain unclear, review says (Military Times) | https://www.militarytimes.com/news/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/ | ai/2026-12-22.md | X | X |
+| Real-time security oversight for autonomous AI agents (Google DeepMind) | https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ | ai/2026-12-23.md | X | X |
+| OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding (Axios) | https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model | ai/2026-12-23.md | X | X |
+| Updating Claude's constitution (Anthropic) | https://www.anthropic.com/news/updating-claudes-constitution | ai/2026-12-23.md | X | X |
+| Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work (SiliconANGLE) | https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/ | ai/2026-12-23.md | X | X |
+| Evaluation Power for Large Language Models: Demonstrations versus Comparisons | https://arxiv.org/abs/2612.31804 | ai/2026-12-23.md | X | X |
