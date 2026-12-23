@@ -408,3 +408,7 @@
 | Post-Processing Guarantees for Classification under Linear-Fractional Performance Metrics | https://arxiv.org/abs/2612.30340 | ml/2026-12-22.md |
 | FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning | https://arxiv.org/abs/2612.30350 | ml/2026-12-22.md |
 | Lightweight Inter-Patient ECG Arrhythmia Classification Using Quantum-Inspired Feature Fusion and Imbalance-Aware Learning | https://arxiv.org/abs/2612.27724 | ml/2026-12-22.md |
+| Converting Neural Architectures to Clustering Algorithms | https://arxiv.org/abs/2612.33843 | ml/2026-12-23.md |
+| Multiplicity Is Not Diversity: Replication-Invariant Ensemble Clustering | https://arxiv.org/abs/2612.34653 | ml/2026-12-23.md |
+| When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification | https://arxiv.org/abs/2612.35199 | ml/2026-12-23.md |
+| PHUE: progressive hardness-aware undersampling ensemble for imbalanced data classification | https://link.springer.com/article/10.1007/s11227-026-09038-8 | ml/2026-12-23.md |
