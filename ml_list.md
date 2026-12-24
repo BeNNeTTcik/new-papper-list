@@ -412,3 +412,8 @@
 | Multiplicity Is Not Diversity: Replication-Invariant Ensemble Clustering | https://arxiv.org/abs/2612.34653 | ml/2026-12-23.md |
 | When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification | https://arxiv.org/abs/2612.35199 | ml/2026-12-23.md |
 | PHUE: progressive hardness-aware undersampling ensemble for imbalanced data classification | https://link.springer.com/article/10.1007/s11227-026-09038-8 | ml/2026-12-23.md |
+| Sublinear Time Clustering: Taming Random Walks in Arbitrary Noise | https://arxiv.org/abs/2612.37239 | ml/2026-12-24.md |
+| BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering | https://arxiv.org/abs/2612.37439 | ml/2026-12-24.md |
+| Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces | https://arxiv.org/abs/2612.36633 | ml/2026-12-24.md |
+| Corporate bankruptcy prediction under severe class imbalance: comparing machine learning models and explaining financial risk signals | https://doi.org/10.1016/j.finr.2026.100212 | ml/2026-12-24.md |
+| Does Hyperparameter Tuning Pay Off on Small, Imbalanced Cancer Data? A Leakage-Controlled Multi-Run Benchmark | https://doi.org/10.22266/ijies2027.0131.44 | ml/2026-12-24.md |
