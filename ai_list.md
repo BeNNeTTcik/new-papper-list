@@ -319,3 +319,8 @@
 | Updating Claude's constitution (Anthropic) | https://www.anthropic.com/news/updating-claudes-constitution | ai/2026-12-23.md | X | X |
 | Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work (SiliconANGLE) | https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/ | ai/2026-12-23.md | X | X |
 | Evaluation Power for Large Language Models: Demonstrations versus Comparisons | https://arxiv.org/abs/2612.31804 | ai/2026-12-23.md | X | X |
+| Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR) | https://metr.org/blog/2026-12-22-anthropic-control-assessment/ | ai/2026-12-24.md | X | X |
+| LEAH: Jointly Training LLM Agents to Act and Revise Their Harness | https://arxiv.org/abs/2612.36154 | ai/2026-12-24.md | X | X |
+| GLM-5.4 open weights: how looped layers work, the license, and hosting (Flavio Copes) | https://flaviocopes.com/glm-5-4/ | ai/2026-12-24.md | X | X |
+| Mistral Discovery: Open Science Research Team (Mistral) | https://mistral.ai/news/mistral-discovery/ | ai/2026-12-24.md | X | X |
+| Do LLMs Have Research Taste? An Analysis Using BoLeBench | https://arxiv.org/abs/2612.35887 | ai/2026-12-24.md | X | X |
