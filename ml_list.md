@@ -417,3 +417,8 @@
 | Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces | https://arxiv.org/abs/2612.36633 | ml/2026-12-24.md |
 | Corporate bankruptcy prediction under severe class imbalance: comparing machine learning models and explaining financial risk signals | https://doi.org/10.1016/j.finr.2026.100212 | ml/2026-12-24.md |
 | Does Hyperparameter Tuning Pay Off on Small, Imbalanced Cancer Data? A Leakage-Controlled Multi-Run Benchmark | https://doi.org/10.22266/ijies2027.0131.44 | ml/2026-12-24.md |
+| Cluster Structure Predicts and Improves Transfer Across Graphs | https://arxiv.org/abs/2612.39367 | ml/2026-12-25.md |
+| Active Estimation and Inference for Logistic Regression with Imbalanced Data | https://arxiv.org/abs/2612.39416 | ml/2026-12-25.md |
+| When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification | https://arxiv.org/abs/2612.39584 | ml/2026-12-25.md |
+| Binary Imbalanced Classification under Random Classification Noise | https://arxiv.org/abs/2612.39080 | ml/2026-12-25.md |
+| Balanced Supervoxel Clustering for Large-Scale Urban Meshes | https://arxiv.org/abs/2612.39108 | ml/2026-12-25.md |
