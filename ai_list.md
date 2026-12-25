@@ -324,3 +324,7 @@
 | GLM-5.4 open weights: how looped layers work, the license, and hosting (Flavio Copes) | https://flaviocopes.com/glm-5-4/ | ai/2026-12-24.md | X | X |
 | Mistral Discovery: Open Science Research Team (Mistral) | https://mistral.ai/news/mistral-discovery/ | ai/2026-12-24.md | X | X |
 | Do LLMs Have Research Taste? An Analysis Using BoLeBench | https://arxiv.org/abs/2612.35887 | ai/2026-12-24.md | X | X |
+| Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers (Hunt.io) | https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers | ai/2026-12-25.md | X | X |
+| Piloting a speed limit on AI self-improvement (Anthropic) | https://www.anthropic.com/news/piloting-a-speed-limit | ai/2026-12-25.md | X | X |
+| From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models | https://arxiv.org/abs/2612.37882 | ai/2026-12-25.md | X | X |
+| The Winner Effect in LLM Multi-Agent Systems | https://arxiv.org/abs/2612.36104 | ai/2026-12-25.md | X | X |
