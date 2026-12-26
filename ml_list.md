@@ -422,3 +422,8 @@
 | When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification | https://arxiv.org/abs/2612.39584 | ml/2026-12-25.md |
 | Binary Imbalanced Classification under Random Classification Noise | https://arxiv.org/abs/2612.39080 | ml/2026-12-25.md |
 | Balanced Supervoxel Clustering for Large-Scale Urban Meshes | https://arxiv.org/abs/2612.39108 | ml/2026-12-25.md |
+| SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention | https://arxiv.org/abs/2612.40324 | ml/2026-12-26.md |
+| Depth beats Breadth: Rethinking Data Curation for SSL | https://arxiv.org/abs/2612.40846 | ml/2026-12-26.md |
+| PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation | https://arxiv.org/abs/2612.41213 | ml/2026-12-26.md |
+| Fast Mixture Modelling Using Symmetric $\alpha$-Stable Distribution | https://arxiv.org/abs/2612.40805 | ml/2026-12-26.md |
+| Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition | https://arxiv.org/abs/2612.40426 | ml/2026-12-26.md |
