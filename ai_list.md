@@ -328,3 +328,8 @@
 | Piloting a speed limit on AI self-improvement (Anthropic) | https://www.anthropic.com/news/piloting-a-speed-limit | ai/2026-12-25.md | X | X |
 | From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models | https://arxiv.org/abs/2612.37882 | ai/2026-12-25.md | X | X |
 | The Winner Effect in LLM Multi-Agent Systems | https://arxiv.org/abs/2612.36104 | ai/2026-12-25.md | X | X |
+| Behind the prompts: What agentic attackers' own conversations reveal (Microsoft) | https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/ | ai/2026-12-26.md |  |  |
+| An update on OpenAI's approach to safety cases (OpenAI) | https://openai.com/index/openai-safety-cases-update/ | ai/2026-12-26.md |  |  |
+| Tencent Hy4.1 Flash — open weights (Hugging Face) | https://huggingface.co/tencent/Hy4.1-flash | ai/2026-12-26.md |  |  |
+| Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts | https://arxiv.org/abs/2612.39960 | ai/2026-12-26.md |  |  |
+| What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast | https://arxiv.org/abs/2612.40749 | ai/2026-12-26.md |  |  |
