@@ -427,3 +427,8 @@
 | PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation | https://arxiv.org/abs/2612.41213 | ml/2026-12-26.md |
 | Fast Mixture Modelling Using Symmetric $\alpha$-Stable Distribution | https://arxiv.org/abs/2612.40805 | ml/2026-12-26.md |
 | Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition | https://arxiv.org/abs/2612.40426 | ml/2026-12-26.md |
+| Geometry-Aware Spatial Clustering Validation with Null-Tested Local Autocorrelation | https://doi.org/10.52939/ijg.v22i12(a).5342 | ml/2026-12-27.md |
+| A Missing-Data-Aware Gaussian Mixture Model with Principal Component Perturbation Analysis for Clustering Heavy Metal Profiles in Coastal Waters | https://doi.org/10.18860/cauchy.v12i1.47702 | ml/2026-12-27.md |
+| A SMOTE-Stacking-TPE Model for Urban Traffic Accident Severity Classification and Interpretation at Intersections and Nonintersections | https://doi.org/10.1061/jtepbs.teeng-9870 | ml/2026-12-27.md |
+| Evaluasi Komparatif Kinerja Multinomial Naïve Bayes sebelum dan sesudah Penerapan SMOTE pada Dataset Tidak Seimbang Ulasan Spotify | https://doi.org/10.63447/jimik.v8i1.2231 | ml/2026-12-27.md |
+| Frozen Multilingual Encoder or Fine-Tuning? A Controlled Empirical Study of Imbalance-Aware Emotion Classification in Low-Resource Languages with Faithfulness-Tested SHAP | https://doi.org/10.22266/ijies2027.0131.88 | ml/2026-12-27.md |
