@@ -333,3 +333,8 @@
 | Tencent Hy4.1 Flash — open weights (Hugging Face) | https://huggingface.co/tencent/Hy4.1-flash | ai/2026-12-26.md |  |  |
 | Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts | https://arxiv.org/abs/2612.39960 | ai/2026-12-26.md |  |  |
 | What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast | https://arxiv.org/abs/2612.40749 | ai/2026-12-26.md |  |  |
+| Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent | https://arxiv.org/abs/2612.40356 | ai/2026-12-27.md |  |  |
+| Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records | https://arxiv.org/abs/2612.40628 | ai/2026-12-27.md |  |  |
+| Amazon in talks to open its store to Meta and OpenAI agents, FT reports (The Next Web) | https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft | ai/2026-12-27.md |  |  |
+| EthBench (Ethereum Foundation) | https://blog.ethereum.org/2026/12/23/ethbench | ai/2026-12-27.md |  |  |
+| Agent of the Day: AW Essential Issue Clustering (GitHub Agentic Workflows) | https://github.github.com/gh-aw/blog/2026-12-25-agent-of-the-day/ | ai/2026-12-27.md |  |  |
