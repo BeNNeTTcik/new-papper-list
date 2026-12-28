@@ -338,3 +338,8 @@
 | Amazon in talks to open its store to Meta and OpenAI agents, FT reports (The Next Web) | https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft | ai/2026-12-27.md |  |  |
 | EthBench (Ethereum Foundation) | https://blog.ethereum.org/2026/12/23/ethbench | ai/2026-12-27.md |  |  |
 | Agent of the Day: AW Essential Issue Clustering (GitHub Agentic Workflows) | https://github.github.com/gh-aw/blog/2026-12-25-agent-of-the-day/ | ai/2026-12-27.md |  |  |
+| Dedicated cryptanalysis safeguards for Gemini (Google DeepMind) | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ | ai/2026-12-28.md |  |  |
+| More than 50 Chinese payment firms targeted by hackers using AI tools (SiliconANGLE) | https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/ | ai/2026-12-28.md |  |  |
+| When agents write the code: Lessons from rebuilding Microsoft Photos (Microsoft) | https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/ | ai/2026-12-28.md |  |  |
+| Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | https://arxiv.org/abs/2612.40708 | ai/2026-12-28.md |  |  |
+| Titrate: Evaluating LLM Agents with Fewer Executions | https://arxiv.org/abs/2612.40453 | ai/2026-12-28.md |  |  |
