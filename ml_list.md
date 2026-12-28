@@ -432,3 +432,8 @@
 | A SMOTE-Stacking-TPE Model for Urban Traffic Accident Severity Classification and Interpretation at Intersections and Nonintersections | https://doi.org/10.1061/jtepbs.teeng-9870 | ml/2026-12-27.md |
 | Evaluasi Komparatif Kinerja Multinomial Naïve Bayes sebelum dan sesudah Penerapan SMOTE pada Dataset Tidak Seimbang Ulasan Spotify | https://doi.org/10.63447/jimik.v8i1.2231 | ml/2026-12-27.md |
 | Frozen Multilingual Encoder or Fine-Tuning? A Controlled Empirical Study of Imbalance-Aware Emotion Classification in Low-Resource Languages with Faithfulness-Tested SHAP | https://doi.org/10.22266/ijies2027.0131.88 | ml/2026-12-27.md |
+| Correlation Clustering Beyond the Integrality Gap of the Cluster LP | https://arxiv.org/abs/2612.40007 | ml/2026-12-28.md |
+| TrustCut: Heterophily-Aware Trusted NCut for Attributed Graph Clustering | https://arxiv.org/abs/2612.33070 | ml/2026-12-28.md |
+| Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering | https://arxiv.org/abs/2612.32852 | ml/2026-12-28.md |
+| Flow-matching Augmentation for Class-imbalanced ECG Classification on PTB-XL | https://arxiv.org/abs/2612.32190 | ml/2026-12-28.md |
+| FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks | https://arxiv.org/abs/2612.38512 | ml/2026-12-28.md |
