@@ -437,3 +437,7 @@
 | Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering | https://arxiv.org/abs/2612.32852 | ml/2026-12-28.md |
 | Flow-matching Augmentation for Class-imbalanced ECG Classification on PTB-XL | https://arxiv.org/abs/2612.32190 | ml/2026-12-28.md |
 | FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks | https://arxiv.org/abs/2612.38512 | ml/2026-12-28.md |
+| CMSSNet: A Cross-Modal Self-Supervised Network for Multimodal Remote Sensing Image Joint Clustering | https://doi.org/10.1109/JSTARS.2026.3756348 | ml/2026-12-29.md |
+| Representative Photovoltaic Scenario Extraction for Multiple Stations via Anchor-Guided Bipartite Graph Clustering | https://doi.org/10.1109/TSG.2026.3744799 | ml/2026-12-29.md |
+| Systematic Evaluation of U-Net Variants for Multiclass Concrete Damage Segmentation: Addressing Class Imbalance with Resource Constraints | https://doi.org/10.1061/jccee5.cpeng-7671 | ml/2026-12-29.md |
+| Analisis Komparatif Algoritma Ensemble dengan Penanganan Class Imbalance dan Interpretasi SHAP untuk Prediksi (IBM HR Analytics) | https://doi.org/10.63447/jimik.v8i1.2309 | ml/2026-12-29.md |
