@@ -343,3 +343,8 @@
 | When agents write the code: Lessons from rebuilding Microsoft Photos (Microsoft) | https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/ | ai/2026-12-28.md |  |  |
 | Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | https://arxiv.org/abs/2612.40708 | ai/2026-12-28.md |  |  |
 | Titrate: Evaluating LLM Agents with Fewer Executions | https://arxiv.org/abs/2612.40453 | ai/2026-12-28.md |  |  |
+| Trump says he will let export control bill become law without his signature (CNBC) | https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html | ai/2026-12-29.md |  |  |
+| Codex Cloud lets you preview iPhone apps without a Mac (9to5Mac) | https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/ | ai/2026-12-29.md |  |  |
+| LLM-jp-4.2 8B Thinking — open weights (NII, Hugging Face) | https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking | ai/2026-12-29.md |  |  |
+| Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory | https://arxiv.org/abs/2612.40629 | ai/2026-12-29.md |  |  |
+| Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks | https://arxiv.org/abs/2612.40371 | ai/2026-12-29.md |  |  |
