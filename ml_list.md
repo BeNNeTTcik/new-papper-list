@@ -441,3 +441,8 @@
 | Representative Photovoltaic Scenario Extraction for Multiple Stations via Anchor-Guided Bipartite Graph Clustering | https://doi.org/10.1109/TSG.2026.3744799 | ml/2026-12-29.md |
 | Systematic Evaluation of U-Net Variants for Multiclass Concrete Damage Segmentation: Addressing Class Imbalance with Resource Constraints | https://doi.org/10.1061/jccee5.cpeng-7671 | ml/2026-12-29.md |
 | Analisis Komparatif Algoritma Ensemble dengan Penanganan Class Imbalance dan Interpretasi SHAP untuk Prediksi (IBM HR Analytics) | https://doi.org/10.63447/jimik.v8i1.2309 | ml/2026-12-29.md |
+| Optimal Rates for Learning $k$-Means | https://arxiv.org/abs/2612.45100 | ml/2026-12-30.md |
+| Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification | https://arxiv.org/abs/2612.45161 | ml/2026-12-30.md |
+| XCT-IDS: An Explainable Transformer Framework with Realism-Audited CTGAN and TVAE Augmentation and SHAP Analysis for Intrusion Detection | https://doi.org/10.22266/ijies2027.0131.95 | ml/2026-12-30.md |
+| When Compression Forgets Rare Attacks: Knowledge Distillation and Quantization for Resource-Constrained IoT Intrusion Detection | https://doi.org/10.22266/ijies2027.0131.57 | ml/2026-12-30.md |
+| Sample Augmentation Framework for Crane Slewing Bearing Micro-Crack Detection Based on Improved Conditional Generative Adversarial Network | https://doi.org/10.32604/cmes.2027.094476 | ml/2026-12-30.md |
