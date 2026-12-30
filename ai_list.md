@@ -348,3 +348,8 @@
 | LLM-jp-4.2 8B Thinking — open weights (NII, Hugging Face) | https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking | ai/2026-12-29.md |  |  |
 | Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory | https://arxiv.org/abs/2612.40629 | ai/2026-12-29.md |  |  |
 | Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks | https://arxiv.org/abs/2612.40371 | ai/2026-12-29.md |  |  |
+| House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February (CNBC) | https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html | ai/2026-12-30.md |  |  |
+| Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution | https://arxiv.org/abs/2612.44623 | ai/2026-12-30.md |  |  |
+| Efficient Serving of LLM Agents on MoE Models | https://arxiv.org/abs/2612.44757 | ai/2026-12-30.md |  |  |
+| Uni-Merge-Qwen4-35B-A3B-General-10in1 — open weights (inclusionAI, Hugging Face) | https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 | ai/2026-12-30.md |  |  |
+| Kakao opens a closed beta of Hearts, its AI agent that lives inside KakaoTalk (Business Upturn) | https://businessupturn.com/technology/kakao-opens-a-closed-beta-of-hearts-its-ai-agent-that-lives-inside-kakaotalk/ | ai/2026-12-30.md |  |  |
