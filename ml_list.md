@@ -446,3 +446,8 @@
 | XCT-IDS: An Explainable Transformer Framework with Realism-Audited CTGAN and TVAE Augmentation and SHAP Analysis for Intrusion Detection | https://doi.org/10.22266/ijies2027.0131.95 | ml/2026-12-30.md |
 | When Compression Forgets Rare Attacks: Knowledge Distillation and Quantization for Resource-Constrained IoT Intrusion Detection | https://doi.org/10.22266/ijies2027.0131.57 | ml/2026-12-30.md |
 | Sample Augmentation Framework for Crane Slewing Bearing Micro-Crack Detection Based on Improved Conditional Generative Adversarial Network | https://doi.org/10.32604/cmes.2027.094476 | ml/2026-12-30.md |
+| Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework (VISTA) | https://arxiv.org/abs/2612.45764 | ml/2026-12-31.md |
+| A kernel-based approach to clustering nonlinear functional time series | https://arxiv.org/abs/2612.46839 | ml/2026-12-31.md |
+| Robust covariance-based oversampling strategies for imbalanced classification | https://doi.org/10.1016/j.patcog.2026.115468 | ml/2026-12-31.md |
+| Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis | https://arxiv.org/abs/2612.45735 | ml/2026-12-31.md |
+| PFedQAvg-DP Personalized Quantum Federated Framework for Privacy-Aware Non-IID Breast Cancer Histopathology Classification | https://doi.org/10.58346/jowua.2026.i4.195 | ml/2026-12-31.md |
