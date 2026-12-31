@@ -353,3 +353,8 @@
 | Efficient Serving of LLM Agents on MoE Models | https://arxiv.org/abs/2612.44757 | ai/2026-12-30.md |  |  |
 | Uni-Merge-Qwen4-35B-A3B-General-10in1 — open weights (inclusionAI, Hugging Face) | https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1 | ai/2026-12-30.md |  |  |
 | Kakao opens a closed beta of Hearts, its AI agent that lives inside KakaoTalk (Business Upturn) | https://businessupturn.com/technology/kakao-opens-a-closed-beta-of-hearts-its-ai-agent-that-lives-inside-kakaotalk/ | ai/2026-12-30.md |  |  |
+| Google says attacker stole code of Gemini AI models in cyber breach (CNBC) | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html | ai/2026-12-31.md |  |  |
+| BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks | https://arxiv.org/abs/2612.45996 | ai/2026-12-31.md |  |  |
+| A Deep Dive into Privileged Critics for Agentic RL | https://arxiv.org/abs/2612.46772 | ai/2026-12-31.md |  |  |
+| Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation | https://arxiv.org/abs/2612.46268 | ai/2026-12-31.md |  |  |
+| Getting AI agents under control (hopefully): 2027 preview (Breaking Defense) | https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/ | ai/2026-12-31.md |  |  |
