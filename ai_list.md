@@ -358,3 +358,8 @@
 | A Deep Dive into Privileged Critics for Agentic RL | https://arxiv.org/abs/2612.46772 | ai/2026-12-31.md |  |  |
 | Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation | https://arxiv.org/abs/2612.46268 | ai/2026-12-31.md |  |  |
 | Getting AI agents under control (hopefully): 2027 preview (Breaking Defense) | https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/ | ai/2026-12-31.md |  |  |
+| Grok 5 and River-1-Base (Simon Willison) | https://simonwillison.net/2026/Dec/31/grok-5-river-1/ | ai/2027-01-01.md |  |  |
+| Anthropic pledges to make cybersecurity 'top priority' in 2027 following AI lab breaches (SiliconANGLE) | https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/ | ai/2027-01-01.md |  |  |
+| SignoffBench: What Do LLM Agents Say When They Ask for Approval? | https://arxiv.org/abs/2612.47438 | ai/2027-01-01.md |  |  |
+| A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures? | https://arxiv.org/abs/2612.47830 | ai/2027-01-01.md |  |  |
+| Can Large Language Models Learn to Infer Changing Latent States? | https://arxiv.org/abs/2612.48188 | ai/2027-01-01.md |  |  |
