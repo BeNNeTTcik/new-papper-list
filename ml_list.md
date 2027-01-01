@@ -451,3 +451,8 @@
 | Robust covariance-based oversampling strategies for imbalanced classification | https://doi.org/10.1016/j.patcog.2026.115468 | ml/2026-12-31.md |
 | Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis | https://arxiv.org/abs/2612.45735 | ml/2026-12-31.md |
 | PFedQAvg-DP Personalized Quantum Federated Framework for Privacy-Aware Non-IID Breast Cancer Histopathology Classification | https://doi.org/10.58346/jowua.2026.i4.195 | ml/2026-12-31.md |
+| Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification | https://arxiv.org/abs/2612.47659 | ml/2027-01-01.md |
+| The Multidimensional Point Distribution Method for Imbalanced Classification: Performance and Geometric Distortion | https://doi.org/10.36287/setsci.27.21.121 | ml/2027-01-01.md |
+| PRISM: Pseudo-label Reliability and Imbalance-Sensitive Modeling for Stream Classification | https://arxiv.org/abs/2612.47849 | ml/2027-01-01.md |
+| What a Clustering Quote Is Worth: A Resolution Floor and a Sampling Certificate for Label-Free Selection | https://arxiv.org/abs/2612.48568 | ml/2027-01-01.md |
+| How to cut a dendrogram: a GNN-based receipt | https://arxiv.org/abs/2612.48614 | ml/2027-01-01.md |
