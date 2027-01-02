@@ -456,3 +456,8 @@
 | PRISM: Pseudo-label Reliability and Imbalance-Sensitive Modeling for Stream Classification | https://arxiv.org/abs/2612.47849 | ml/2027-01-01.md |
 | What a Clustering Quote Is Worth: A Resolution Floor and a Sampling Certificate for Label-Free Selection | https://arxiv.org/abs/2612.48568 | ml/2027-01-01.md |
 | How to cut a dendrogram: a GNN-based receipt | https://arxiv.org/abs/2612.48614 | ml/2027-01-01.md |
+| A Nonparametric Latent Block Model for Co-Clustering | https://arxiv.org/abs/2612.50917 | ml/2027-01-02.md |
+| When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise | https://arxiv.org/abs/2612.51147 | ml/2027-01-02.md |
+| A Multiscale Generative Adversarial Networks Framework With Attention-Guided Statistical Loss for Imbalanced Internet of Things Network Attack Detection | https://doi.org/10.1109/JIOT.2026.3723815 | ml/2027-01-02.md |
+| Leakage-Safe Evaluation of Lightweight Attention and Mutual-Information Feature Selection for IoT and IIoT Intrusion Detection | https://doi.org/10.1109/JIOT.2026.3754627 | ml/2027-01-02.md |
+| Benchmarking vision-language models for coding iRAP road attributes from street imagery | https://arxiv.org/abs/2612.50339 | ml/2027-01-02.md |
