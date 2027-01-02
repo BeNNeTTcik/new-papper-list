@@ -363,3 +363,8 @@
 | SignoffBench: What Do LLM Agents Say When They Ask for Approval? | https://arxiv.org/abs/2612.47438 | ai/2027-01-01.md |  |  |
 | A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures? | https://arxiv.org/abs/2612.47830 | ai/2027-01-01.md |  |  |
 | Can Large Language Models Learn to Infer Changing Latent States? | https://arxiv.org/abs/2612.48188 | ai/2027-01-01.md |  |  |
+| Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years (The Hacker News) | https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html | ai/2027-01-02.md |  |  |
+| Virginia governor declares state of emergency over 'escalating cyber threats' (NBC News) | https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261 | ai/2027-01-02.md |  |  |
+| Neo-Flash-Base — open weights (Arcee AI, Hugging Face) | https://huggingface.co/arcee-ai/Neo-Flash-Base | ai/2027-01-02.md |  |  |
+| FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control | https://arxiv.org/abs/2612.49909 | ai/2027-01-02.md |  |  |
+| Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models | https://arxiv.org/abs/2612.49111 | ai/2027-01-02.md |  |  |
